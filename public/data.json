@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-11-28T20:44:49.403Z",
+  "generatedAt": "2026-11-29T08:18:37.789Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,21 +36,21 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-11-28T20:44:49Z",
-      "endDateTime": "2027-02-26T20:44:49Z"
+      "startDateTime": "2026-11-29T08:18:37Z",
+      "endDateTime": "2027-02-27T08:18:37Z"
     },
-    "eventsConsidered": 516,
-    "eventsReported": 516,
+    "eventsConsidered": 506,
+    "eventsReported": 506,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 127
+      "count": 125
     },
     {
       "name": "Other",
-      "count": 120
+      "count": 118
     },
     {
       "name": "Alternative",
@@ -58,7 +58,7 @@
     },
     {
       "name": "Dance/Electronic",
-      "count": 42
+      "count": 40
     },
     {
       "name": "Pop",
@@ -66,7 +66,7 @@
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 31
+      "count": 28
     },
     {
       "name": "R&B",
@@ -74,7 +74,7 @@
     },
     {
       "name": "Folk",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Blues",
@@ -194,111 +194,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "G5vYZ_aEOcK9c",
-      "artist": "Journey",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8yjf",
-      "artist": "Cartoon Hearts/ Amity St./ Trip Drive/ Zacc & The Scissorlips",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfuMP0",
-      "artist": "Thus Spoke Zarathustra/ Destroy All! Humans/ What I Bleed Is Yours/ Fall of the King",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_oJn_sZF",
-      "artist": "Jackie Greene",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7SG7",
-      "artist": "Porter Robinson",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe4Qd",
-      "artist": "Zepparella",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfJ9rK",
-      "artist": "Fleetwood Macramé",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAb0M",
-      "artist": "Mustache Harbor",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGvZ7",
-      "artist": "Broadway Rave",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA77jZ",
-      "artist": "Petty Theft",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGYqf",
-      "artist": "Oden & Fatzo Live",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afu-1f",
-      "artist": "Mikey Vee, Lyka B, Solus The Happy Human",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7PgGw",
-      "artist": "Devault",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_KLQ1qwG",
-      "artist": "Vessbroz",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afoef0",
-      "artist": "AFROBASHMENT(Afrobeats, Dancehall, Hip-hop & more) w/ Daghe + Ignacia + Doc Limo",
-      "date": "Sat Nov 28",
-      "localDate": "2026-11-28",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AA7sP7",
       "artist": "Porter Robinson",
@@ -533,13 +428,6 @@
     {
       "id": "rZ7HnEZ1Af8yj0",
       "artist": "Buzzed Lightbeer/ Bloodsugar/ Leer/ For Horses",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7Ffk",
-      "artist": "Berner",
       "date": "Fri Dec 4",
       "localDate": "2026-12-04",
       "reason": "no taste match"
@@ -3798,7 +3686,49 @@
       "date": "Thu Feb 25",
       "localDate": "2027-02-25",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_42Oaacd",
+      "artist": "Ashe",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfudGf",
+      "artist": "The Stone Foxes",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pe0f",
+      "artist": "Wailin' Jennys",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afudaf",
+      "artist": "Jack Kays and his Band",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA4GV",
+      "artist": "Daily Bread",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfooJ7",
+      "artist": "Daft Punk Night",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 516
+  "eventCount": 506
 }
