@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-11-29T08:18:37.789Z",
+  "generatedAt": "2026-11-29T21:08:45.969Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,8 +36,8 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-11-29T08:18:37Z",
-      "endDateTime": "2027-02-27T08:18:37Z"
+      "startDateTime": "2026-11-29T21:08:45Z",
+      "endDateTime": "2027-02-27T21:08:45Z"
     },
     "eventsConsidered": 506,
     "eventsReported": 506,
@@ -155,7 +155,7 @@
       "score": 54,
       "raw": 46,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 22 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 21 days out. Oakland venue, Sunday.",
       "urgent": false,
       "breakdown": {
         "taste": {
@@ -178,7 +178,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 22,
+          "daysUntilShow": 21,
           "imminent": false
         },
         "effort": {
