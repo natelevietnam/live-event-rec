@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-11-30T09:27:14.318Z",
+  "generatedAt": "2026-12-01T03:32:36.125Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-11-30T09:27:14Z",
-      "endDateTime": "2027-02-28T09:27:14Z"
+      "startDateTime": "2026-12-01T03:32:36Z",
+      "endDateTime": "2027-03-01T03:32:36Z"
     },
-    "eventsConsidered": 510,
-    "eventsReported": 510,
+    "eventsConsidered": 515,
+    "eventsReported": 515,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 127
+      "count": 128
     },
     {
       "name": "Other",
-      "count": 118
+      "count": 119
     },
     {
       "name": "Alternative",
-      "count": 56
+      "count": 57
     },
     {
       "name": "Dance/Electronic",
@@ -66,7 +66,7 @@
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 29
+      "count": 30
     },
     {
       "name": "R&B",
@@ -105,16 +105,16 @@
       "count": 7
     },
     {
+      "name": "Miscellaneous",
+      "count": 2
+    },
+    {
       "name": "New Age",
       "count": 2
     },
     {
       "name": "Reggae",
       "count": 2
-    },
-    {
-      "name": "Miscellaneous",
-      "count": 1
     },
     {
       "name": "Music",
@@ -159,7 +159,7 @@
       "score": 54,
       "raw": 46,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 21 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 20 days out. Oakland venue, Sunday.",
       "urgent": false,
       "breakdown": {
         "taste": {
@@ -182,7 +182,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 21,
+          "daysUntilShow": 20,
           "imminent": false
         },
         "effort": {
@@ -539,7 +539,7 @@
       "artist": "4 Lads From Liverpool",
       "date": "Sat Dec 5",
       "localDate": "2026-12-05",
-      "reason": "no taste match"
+      "reason": "cancelled"
     },
     {
       "id": "Z7r9jZ1AAe8J4",
@@ -2649,6 +2649,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_9JtzyiF",
+      "artist": "Cash Money Tour",
+      "date": "Sun Jan 24",
+      "localDate": "2027-01-24",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_pDd8hK1",
       "artist": "Los Terricolas De Nestor Daniel",
       "date": "Sun Jan 24",
@@ -3150,6 +3157,13 @@
       "artist": "3l3d3p",
       "date": "Wed Feb 10",
       "localDate": "2027-02-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vV0N",
+      "artist": "Haunt Me, Midi Memory, Stare Away",
+      "date": "Thu Feb 11",
+      "localDate": "2027-02-11",
       "reason": "no taste match"
     },
     {
@@ -3760,7 +3774,28 @@
       "date": "Sat Feb 27",
       "localDate": "2027-02-27",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAEqw",
+      "artist": "KREAM",
+      "date": "Sat Feb 27",
+      "localDate": "2027-02-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7PvbU",
+      "artist": "Jewels of the Nile",
+      "date": "Sun Feb 28",
+      "localDate": "2027-02-28",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_K5AhPqF",
+      "artist": "James Marriott",
+      "date": "Sun Feb 28",
+      "localDate": "2027-02-28",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 510
+  "eventCount": 515
 }
