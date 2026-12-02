@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-01T03:32:36.125Z",
+  "generatedAt": "2026-12-02T11:34:13.423Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-01T03:32:36Z",
-      "endDateTime": "2027-03-01T03:32:36Z"
+      "startDateTime": "2026-12-02T11:34:13Z",
+      "endDateTime": "2027-03-02T11:34:13Z"
     },
-    "eventsConsidered": 515,
-    "eventsReported": 515,
+    "eventsConsidered": 525,
+    "eventsReported": 525,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 128
+      "count": 132
     },
     {
       "name": "Other",
@@ -58,7 +58,7 @@
     },
     {
       "name": "Dance/Electronic",
-      "count": 40
+      "count": 42
     },
     {
       "name": "Pop",
@@ -70,15 +70,15 @@
     },
     {
       "name": "R&B",
-      "count": 18
-    },
-    {
-      "name": "Folk",
-      "count": 13
+      "count": 17
     },
     {
       "name": "Blues",
-      "count": 11
+      "count": 14
+    },
+    {
+      "name": "Folk",
+      "count": 14
     },
     {
       "name": "Country",
@@ -89,15 +89,15 @@
       "count": 11
     },
     {
+      "name": "Jazz",
+      "count": 8
+    },
+    {
       "name": "World",
       "count": 8
     },
     {
       "name": "Classical",
-      "count": 7
-    },
-    {
-      "name": "Jazz",
       "count": 7
     },
     {
@@ -159,7 +159,7 @@
       "score": 54,
       "raw": 46,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 20 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 19 days out. Oakland venue, Sunday.",
       "urgent": false,
       "breakdown": {
         "taste": {
@@ -182,7 +182,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 20,
+          "daysUntilShow": 19,
           "imminent": false
         },
         "effort": {
@@ -198,34 +198,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1AfGx8V",
-      "artist": "UNKLE",
-      "date": "Mon Nov 30",
-      "localDate": "2026-11-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "1Ae0Z_pGkI2EZ-e",
-      "artist": "Gorilla Glue & Lil Nakur",
-      "date": "Tue Dec 1",
-      "localDate": "2026-12-01",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_G1_Rsak",
-      "artist": "Jalen Ngonda",
-      "date": "Tue Dec 1",
-      "localDate": "2026-12-01",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFEp7",
-      "artist": "Karaoke Tuesday",
-      "date": "Tue Dec 1",
-      "localDate": "2026-12-01",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_A2KV6-_",
       "artist": "The Neighbourhood",
@@ -308,7 +280,7 @@
       "artist": "2th/ A Brief Memoir/ A Mourning In Heaven/ Softsnag/ County Fair",
       "date": "Thu Dec 3",
       "localDate": "2026-12-03",
-      "reason": "no taste match"
+      "reason": "cancelled"
     },
     {
       "id": "G5vYZ_8EbEMOl",
@@ -551,6 +523,13 @@
     {
       "id": "rZ7HnEZ1AfCoOV",
       "artist": "Slow Joy/ aWannabe/ TBA",
+      "date": "Sat Dec 5",
+      "localDate": "2026-12-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9C19FdV",
+      "artist": "Rex Foundation Benefit",
       "date": "Sat Dec 5",
       "localDate": "2026-12-05",
       "reason": "no taste match"
@@ -1767,10 +1746,24 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAAtFF",
+      "artist": "Boney James",
+      "date": "Tue Dec 29",
+      "localDate": "2026-12-29",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1AfFE_0",
       "artist": "Karaoke Tuesday",
       "date": "Tue Dec 29",
       "localDate": "2026-12-29",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAtFa",
+      "artist": "Boney James",
+      "date": "Wed Dec 30",
+      "localDate": "2026-12-30",
       "reason": "no taste match"
     },
     {
@@ -1797,6 +1790,20 @@
     {
       "id": "G5vYZ_fB9sy89",
       "artist": "Steely Dead",
+      "date": "Wed Dec 30",
+      "localDate": "2026-12-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eePN",
+      "artist": "Thievery Corporation",
+      "date": "Wed Dec 30",
+      "localDate": "2026-12-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAK04",
+      "artist": "Boney James",
       "date": "Wed Dec 30",
       "localDate": "2026-12-30",
       "reason": "no taste match"
@@ -2075,6 +2082,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4v_4S",
+      "artist": "Love In The Club: 2000's Hip Hop & R&B Dance Party",
+      "date": "Fri Jan 8",
+      "localDate": "2027-01-08",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AA77j9",
       "artist": "Western Standard Time Ska Orchestra",
       "date": "Fri Jan 8",
@@ -2140,6 +2154,13 @@
     {
       "id": "rZ7HnEZ1AfuwPV",
       "artist": "Scott Pemberton + The Westones + Boot Juice",
+      "date": "Sat Jan 9",
+      "localDate": "2027-01-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9Nm4wbc",
+      "artist": "Folk Night Out",
       "date": "Sat Jan 9",
       "localDate": "2027-01-09",
       "reason": "no taste match"
@@ -2735,6 +2756,13 @@
     {
       "id": "G5vYZ_4ulT7xO",
       "artist": "Pure Prairie League",
+      "date": "Wed Jan 27",
+      "localDate": "2027-01-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eeGd",
+      "artist": "The Naked Brothers Band",
       "date": "Wed Jan 27",
       "localDate": "2027-01-27",
       "reason": "no taste match"
@@ -3377,6 +3405,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_9rDEqvq",
+      "artist": "Mike Gordon",
+      "date": "Wed Feb 17",
+      "localDate": "2027-02-17",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_pHcc7uX",
       "artist": "Nu Genea",
       "date": "Thu Feb 18",
@@ -3713,6 +3748,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_95KOIGK",
+      "artist": "Earlybirds Club",
+      "date": "Sat Feb 27",
+      "localDate": "2027-02-27",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_4lDDT0j",
       "artist": "Sullivan King",
       "date": "Sat Feb 27",
@@ -3795,7 +3837,35 @@
       "date": "Sun Feb 28",
       "localDate": "2027-02-28",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_pUQX53G",
+      "artist": "Santana",
+      "date": "Sun Feb 28",
+      "localDate": "2027-02-28",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAvzfV",
+      "artist": "Valley",
+      "date": "Mon Mar 1",
+      "localDate": "2027-03-01",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfGOpf",
+      "artist": "Moody Joody",
+      "date": "Mon Mar 1",
+      "localDate": "2027-03-01",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfG3oV",
+      "artist": "Marian Hill",
+      "date": "Mon Mar 1",
+      "localDate": "2027-03-01",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 515
+  "eventCount": 525
 }
