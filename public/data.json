@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-02T11:34:13.423Z",
+  "generatedAt": "2026-12-03T15:36:29.286Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-02T11:34:13Z",
-      "endDateTime": "2027-03-02T11:34:13Z"
+      "startDateTime": "2026-12-03T15:36:29Z",
+      "endDateTime": "2027-03-03T15:36:29Z"
     },
-    "eventsConsidered": 525,
-    "eventsReported": 525,
+    "eventsConsidered": 526,
+    "eventsReported": 526,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 132
+      "count": 127
     },
     {
       "name": "Other",
-      "count": 119
+      "count": 118
     },
     {
       "name": "Alternative",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Dance/Electronic",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 32
+      "count": 35
     },
     {
       "name": "Hip-Hop/Rap",
@@ -106,7 +106,7 @@
     },
     {
       "name": "Miscellaneous",
-      "count": 2
+      "count": 4
     },
     {
       "name": "New Age",
@@ -118,6 +118,10 @@
     },
     {
       "name": "Music",
+      "count": 1
+    },
+    {
+      "name": "Religious",
       "count": 1
     },
     {
@@ -159,7 +163,7 @@
       "score": 54,
       "raw": 46,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 19 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 17 days out. Oakland venue, Sunday.",
       "urgent": false,
       "breakdown": {
         "taste": {
@@ -182,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 19,
+          "daysUntilShow": 17,
           "imminent": false
         },
         "effort": {
@@ -198,83 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "G5vYZ_A2KV6-_",
-      "artist": "The Neighbourhood",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_pYjxiwL",
-      "artist": "Movie",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_44D4UmR",
-      "artist": "Silverado Pickups",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfZwOV",
-      "artist": "Open Mic Night",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7Jo0A",
-      "artist": "The Carpenters Songbook - A Live Celebration",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGFjV",
-      "artist": "The Buttertones",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4vZOS",
-      "artist": "The Kilans",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_CtT897C",
-      "artist": "Eloise",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af1AA7",
-      "artist": "The Womack Sisters",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAv6f3",
-      "artist": "Deap Vally",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAbPb",
-      "artist": "Rita Wilson",
-      "date": "Wed Dec 2",
-      "localDate": "2026-12-02",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1Afok-f",
       "artist": "2th/ A Brief Memoir/ A Mourning In Heaven/ Softsnag/ County Fair",
@@ -802,7 +729,7 @@
     },
     {
       "id": "rZ7HnEZ1AfuvG0",
-      "artist": "Kumo 99",
+      "artist": "Kumo 99, Begging Dog",
       "date": "Tue Dec 8",
       "localDate": "2026-12-08",
       "reason": "no taste match"
@@ -838,6 +765,13 @@
     {
       "id": "rZ7HnEZ1AfFECf",
       "artist": "Karaoke Tuesday",
+      "date": "Tue Dec 8",
+      "localDate": "2026-12-08",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAsxe",
+      "artist": "Frost Children",
       "date": "Tue Dec 8",
       "localDate": "2026-12-08",
       "reason": "no taste match"
@@ -1134,7 +1068,7 @@
       "artist": "the olllam",
       "date": "Sat Dec 12",
       "localDate": "2026-12-12",
-      "reason": "no taste match"
+      "reason": "cancelled"
     },
     {
       "id": "Z7r9jZ1AAZMaE",
@@ -2509,6 +2443,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AA7O7A",
+      "artist": "Alan Cumming",
+      "date": "Fri Jan 22",
+      "localDate": "2027-01-22",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_oK4pKbl",
       "artist": "fakemink",
       "date": "Fri Jan 22",
@@ -3076,6 +3017,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAefu4",
+      "artist": "Thee Phantom & Illharmonic Orchestra",
+      "date": "Sat Feb 6",
+      "localDate": "2027-02-06",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1A7Px4Y",
       "artist": "LP and The Vinyl",
       "date": "Sat Feb 6",
@@ -3286,6 +3234,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4e78S",
+      "artist": "Forever Grey — A Silence Like Eternity Tour",
+      "date": "Fri Feb 12",
+      "localDate": "2027-02-12",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AA77-4",
       "artist": "Don Trip",
       "date": "Fri Feb 12",
@@ -3370,6 +3325,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "16vjZ_b1bG7BbVj",
+      "artist": "Johnny Gill",
+      "date": "Sun Feb 14",
+      "localDate": "2027-02-14",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_pOcKncF",
       "artist": "Pancho Barraza",
       "date": "Sun Feb 14",
@@ -3414,6 +3376,13 @@
     {
       "id": "G5vYZ_pHcc7uX",
       "artist": "Nu Genea",
+      "date": "Thu Feb 18",
+      "localDate": "2027-02-18",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vtrK",
+      "artist": "Empress of",
       "date": "Thu Feb 18",
       "localDate": "2027-02-18",
       "reason": "no taste match"
@@ -3865,7 +3834,49 @@
       "date": "Mon Mar 1",
       "localDate": "2027-03-01",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_3NpydIE",
+      "artist": "Elevation Worship",
+      "date": "Tue Mar 2",
+      "localDate": "2027-03-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7PvbM",
+      "artist": "Jewels of the Nile",
+      "date": "Tue Mar 2",
+      "localDate": "2027-03-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_piQQUQL",
+      "artist": "Westlife",
+      "date": "Tue Mar 2",
+      "localDate": "2027-03-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_KJwW4Q0",
+      "artist": "Wasia Project",
+      "date": "Tue Mar 2",
+      "localDate": "2027-03-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfCkff",
+      "artist": "Vincent Lima",
+      "date": "Tue Mar 2",
+      "localDate": "2027-03-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfFEQ7",
+      "artist": "Karaoke Tuesday",
+      "date": "Tue Mar 2",
+      "localDate": "2027-03-02",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 525
+  "eventCount": 526
 }
