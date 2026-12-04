@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-03T15:36:29.286Z",
+  "generatedAt": "2026-12-04T13:29:41.270Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,11 +36,11 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-03T15:36:29Z",
-      "endDateTime": "2027-03-03T15:36:29Z"
+      "startDateTime": "2026-12-04T13:29:41Z",
+      "endDateTime": "2027-03-04T13:29:41Z"
     },
-    "eventsConsidered": 526,
-    "eventsReported": 526,
+    "eventsConsidered": 525,
+    "eventsReported": 525,
     "truncated": false
   },
   "genres": [
@@ -50,7 +50,7 @@
     },
     {
       "name": "Other",
-      "count": 118
+      "count": 116
     },
     {
       "name": "Alternative",
@@ -66,11 +66,11 @@
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 30
+      "count": 28
     },
     {
       "name": "R&B",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Blues",
@@ -82,14 +82,22 @@
     },
     {
       "name": "Country",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Latin",
       "count": 11
     },
     {
+      "name": "Classical",
+      "count": 8
+    },
+    {
       "name": "Jazz",
+      "count": 8
+    },
+    {
+      "name": "Metal",
       "count": 8
     },
     {
@@ -97,16 +105,8 @@
       "count": 8
     },
     {
-      "name": "Classical",
-      "count": 7
-    },
-    {
-      "name": "Metal",
-      "count": 7
-    },
-    {
       "name": "Miscellaneous",
-      "count": 4
+      "count": 5
     },
     {
       "name": "New Age",
@@ -202,69 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1Afok-f",
-      "artist": "2th/ A Brief Memoir/ A Mourning In Heaven/ Softsnag/ County Fair",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "cancelled"
-    },
-    {
-      "id": "G5vYZ_8EbEMOl",
-      "artist": "Rod Stewart Tribute",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGfGf",
-      "artist": "Elijah Fox",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfPv0N",
-      "artist": "MEEK",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afug17",
-      "artist": "Sunshine Benzie",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "cancelled"
-    },
-    {
-      "id": "G5vYZ_1N8zXfr",
-      "artist": "Fetty Wap",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4ZgoN",
-      "artist": "The Womack Sisters",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe88I",
-      "artist": "Night Lovell",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8QD4N94",
-      "artist": "Rita Wilson",
-      "date": "Thu Dec 3",
-      "localDate": "2026-12-03",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_2NoqbG8",
       "artist": "The String Cheese Incident",
@@ -449,7 +386,7 @@
     },
     {
       "id": "rZ7HnEZ1AfCoOV",
-      "artist": "Slow Joy/ aWannabe/ TBA",
+      "artist": "Slow Joy/ aWannabe/ Trip Dive",
       "date": "Sat Dec 5",
       "localDate": "2026-12-05",
       "reason": "no taste match"
@@ -2233,6 +2170,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4vy-K",
+      "artist": "The TRL Party: The Ultimate 2000's Throwback Party",
+      "date": "Fri Jan 15",
+      "localDate": "2027-01-15",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1AfGMjV",
       "artist": "Sister Nancy",
       "date": "Fri Jan 15",
@@ -2871,7 +2815,7 @@
     },
     {
       "id": "rZ7HnEZ1A4vbqK",
-      "artist": "Tony Jupiter",
+      "artist": "Tony Jupiter, Chicano Mosh",
       "date": "Sun Jan 31",
       "localDate": "2027-01-31",
       "reason": "no taste match"
@@ -3320,6 +3264,13 @@
     {
       "id": "rZ7HnEZ1AfGN-7",
       "artist": "Ikkimel",
+      "date": "Sun Feb 14",
+      "localDate": "2027-02-14",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4e6ZS",
+      "artist": "Computer Kill & Future Nobodies",
       "date": "Sun Feb 14",
       "localDate": "2027-02-14",
       "reason": "no taste match"
@@ -3876,7 +3827,49 @@
       "date": "Tue Mar 2",
       "localDate": "2027-03-02",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pv_v",
+      "artist": "Jewels of the Nile",
+      "date": "Wed Mar 3",
+      "localDate": "2027-03-03",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A70_-I",
+      "artist": "Vienna Philharmonic Orchestra",
+      "date": "Wed Mar 3",
+      "localDate": "2027-03-03",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_1m0MWVc",
+      "artist": "Blondshell",
+      "date": "Wed Mar 3",
+      "localDate": "2027-03-03",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfCk7f",
+      "artist": "Al Olender",
+      "date": "Wed Mar 3",
+      "localDate": "2027-03-03",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAe7Cd",
+      "artist": "Eluveitie",
+      "date": "Wed Mar 3",
+      "localDate": "2027-03-03",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA77-b",
+      "artist": "TopHouse",
+      "date": "Wed Mar 3",
+      "localDate": "2027-03-03",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 526
+  "eventCount": 525
 }
