@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-04T13:29:41.270Z",
+  "generatedAt": "2026-12-05T08:47:07.357Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,41 +36,41 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-04T13:29:41Z",
-      "endDateTime": "2027-03-04T13:29:41Z"
+      "startDateTime": "2026-12-05T08:47:07Z",
+      "endDateTime": "2027-03-05T08:47:07Z"
     },
-    "eventsConsidered": 525,
-    "eventsReported": 525,
+    "eventsConsidered": 513,
+    "eventsReported": 513,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 127
+      "count": 122
     },
     {
       "name": "Other",
-      "count": 116
+      "count": 115
     },
     {
       "name": "Alternative",
-      "count": 58
+      "count": 57
     },
     {
       "name": "Dance/Electronic",
-      "count": 42
+      "count": 39
     },
     {
       "name": "Pop",
-      "count": 35
+      "count": 37
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 28
+      "count": 27
     },
     {
       "name": "R&B",
-      "count": 16
+      "count": 15
     },
     {
       "name": "Blues",
@@ -86,11 +86,7 @@
     },
     {
       "name": "Latin",
-      "count": 11
-    },
-    {
-      "name": "Classical",
-      "count": 8
+      "count": 12
     },
     {
       "name": "Jazz",
@@ -101,16 +97,16 @@
       "count": 8
     },
     {
-      "name": "World",
-      "count": 8
+      "name": "Classical",
+      "count": 7
     },
     {
       "name": "Miscellaneous",
-      "count": 5
+      "count": 6
     },
     {
-      "name": "New Age",
-      "count": 2
+      "name": "World",
+      "count": 6
     },
     {
       "name": "Reggae",
@@ -118,6 +114,10 @@
     },
     {
       "name": "Music",
+      "count": 1
+    },
+    {
+      "name": "New Age",
       "count": 1
     },
     {
@@ -163,7 +163,7 @@
       "score": 54,
       "raw": 46,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 17 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 16 days out. Oakland venue, Sunday.",
       "urgent": false,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 17,
+          "daysUntilShow": 16,
           "imminent": false
         },
         "effort": {
@@ -203,134 +203,8 @@
   ],
   "cut": [
     {
-      "id": "G5vYZ_2NoqbG8",
-      "artist": "The String Cheese Incident",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_5CHDJie",
-      "artist": "John Summit",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe8JK",
-      "artist": "San Francisco Gay Men's Chorus",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAZVvP",
-      "artist": "Ambrose Akinmusire",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8yj0",
-      "artist": "Buzzed Lightbeer/ Bloodsugar/ Leer/ For Horses",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvJGo",
-      "artist": "Amorphis",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAbP-",
-      "artist": "Melvin Seals and JGB",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7P-j-",
-      "artist": "Charo",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_1zD0GtE",
-      "artist": "You Should Be Dancing - A Tribute to the Bee Gees",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_CjHxbFf",
-      "artist": "Mannheim Steamroller Christmas",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afu8fV",
-      "artist": "Gimme Gimme Disco",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
       "id": "rZ7HnEZ1Afo3u0",
       "artist": "Sleepyhead",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afuw00",
-      "artist": "Nirosta Steel",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af17Jf",
-      "artist": "Nightmare of You",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvoQ7",
-      "artist": "Demola",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAekAK",
-      "artist": "Tara Yummy",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af-VjN",
-      "artist": "LIFE OF THE PARTY - Oakland's Top First Friday Party!",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "cancelled"
-    },
-    {
-      "id": "169ZkfsotZAuadak",
-      "artist": "Grasshopper",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_2NhLQ4c",
-      "artist": "The String Cheese Incident",
       "date": "Fri Dec 4",
       "localDate": "2026-12-04",
       "reason": "no taste match"
@@ -1610,6 +1484,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4e8oS",
+      "artist": " C Breezy Quartet, Taco Mosh, PVJR",
+      "date": "Sun Dec 27",
+      "localDate": "2026-12-27",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAe4Q8",
       "artist": "Jerry's Middle Finger",
       "date": "Sun Dec 27",
@@ -2653,6 +2534,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAAI7V",
+      "artist": "Nat & Alex Wolff",
+      "date": "Wed Jan 27",
+      "localDate": "2027-01-27",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1AfCA_0",
       "artist": "Jon Bryant",
       "date": "Wed Jan 27",
@@ -3178,13 +3066,6 @@
       "reason": "no taste match"
     },
     {
-      "id": "rZ7HnEZ1A4e78S",
-      "artist": "Forever Grey — A Silence Like Eternity Tour",
-      "date": "Fri Feb 12",
-      "localDate": "2027-02-12",
-      "reason": "no taste match"
-    },
-    {
       "id": "Z7r9jZ1AA77-4",
       "artist": "Don Trip",
       "date": "Fri Feb 12",
@@ -3243,6 +3124,13 @@
     {
       "id": "rZ7HnEZ1AfGP70",
       "artist": "Aubory Bugg",
+      "date": "Sat Feb 13",
+      "localDate": "2027-02-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4e78S",
+      "artist": "Forever Grey — A Silence Like Eternity Tour",
       "date": "Sat Feb 13",
       "localDate": "2027-02-13",
       "reason": "no taste match"
@@ -3439,6 +3327,13 @@
     {
       "id": "Z7r9jZ1AAvwQ_",
       "artist": "Chamber Music Series",
+      "date": "Sun Feb 21",
+      "localDate": "2027-02-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_b6m3OT-",
+      "artist": "Lennon Stella",
       "date": "Sun Feb 21",
       "localDate": "2027-02-21",
       "reason": "no taste match"
@@ -3869,7 +3764,28 @@
       "date": "Wed Mar 3",
       "localDate": "2027-03-03",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pvbg",
+      "artist": "Jewels of the Nile",
+      "date": "Thu Mar 4",
+      "localDate": "2027-03-04",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9N-D8Bc",
+      "artist": "Ricardo Arjona",
+      "date": "Thu Mar 4",
+      "localDate": "2027-03-04",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_pnEjcNe",
+      "artist": "Dirtwire",
+      "date": "Thu Mar 4",
+      "localDate": "2027-03-04",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 525
+  "eventCount": 513
 }
