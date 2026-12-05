@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-05T08:47:07.357Z",
+  "generatedAt": "2026-12-05T21:07:50.528Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-05T08:47:07Z",
-      "endDateTime": "2027-03-05T08:47:07Z"
+      "startDateTime": "2026-12-05T21:07:50Z",
+      "endDateTime": "2027-03-05T21:07:50Z"
     },
-    "eventsConsidered": 513,
-    "eventsReported": 513,
+    "eventsConsidered": 511,
+    "eventsReported": 511,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 122
+      "count": 121
     },
     {
       "name": "Other",
@@ -73,12 +73,12 @@
       "count": 15
     },
     {
-      "name": "Blues",
+      "name": "Folk",
       "count": 14
     },
     {
-      "name": "Folk",
-      "count": 14
+      "name": "Blues",
+      "count": 13
     },
     {
       "name": "Country",
@@ -163,7 +163,7 @@
       "score": 54,
       "raw": 46,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 16 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 15 days out. Oakland venue, Sunday.",
       "urgent": false,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 16,
+          "daysUntilShow": 15,
           "imminent": false
         },
         "effort": {
@@ -202,13 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1Afo3u0",
-      "artist": "Sleepyhead",
-      "date": "Fri Dec 4",
-      "localDate": "2026-12-04",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAe8Jf",
       "artist": "San Francisco Gay Men's Chorus",
@@ -352,13 +345,6 @@
     {
       "id": "Z7r9jZ1A70s8N",
       "artist": "Helene Grimaud",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7Pobv",
-      "artist": "John Zorn",
       "date": "Sun Dec 6",
       "localDate": "2026-12-06",
       "reason": "no taste match"
@@ -3787,5 +3773,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 513
+  "eventCount": 511
 }
