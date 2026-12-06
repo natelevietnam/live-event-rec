@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-05T21:07:50.528Z",
+  "generatedAt": "2026-12-06T08:32:11.556Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,57 +36,57 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-05T21:07:50Z",
-      "endDateTime": "2027-03-05T21:07:50Z"
+      "startDateTime": "2026-12-06T08:32:11Z",
+      "endDateTime": "2027-03-06T08:32:11Z"
     },
-    "eventsConsidered": 511,
-    "eventsReported": 511,
+    "eventsConsidered": 496,
+    "eventsReported": 496,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 121
+      "count": 119
     },
     {
       "name": "Other",
-      "count": 115
+      "count": 110
     },
     {
       "name": "Alternative",
-      "count": 57
-    },
-    {
-      "name": "Dance/Electronic",
-      "count": 39
+      "count": 58
     },
     {
       "name": "Pop",
       "count": 37
     },
     {
-      "name": "Hip-Hop/Rap",
-      "count": 27
+      "name": "Dance/Electronic",
+      "count": 35
     },
     {
-      "name": "R&B",
-      "count": 15
+      "name": "Hip-Hop/Rap",
+      "count": 28
     },
     {
       "name": "Folk",
       "count": 14
     },
     {
-      "name": "Blues",
-      "count": 13
+      "name": "R&B",
+      "count": 14
     },
     {
-      "name": "Country",
+      "name": "Blues",
       "count": 12
     },
     {
       "name": "Latin",
       "count": 12
+    },
+    {
+      "name": "Country",
+      "count": 11
     },
     {
       "name": "Jazz",
@@ -97,16 +97,16 @@
       "count": 8
     },
     {
-      "name": "Classical",
+      "name": "Miscellaneous",
       "count": 7
     },
     {
-      "name": "Miscellaneous",
-      "count": 6
+      "name": "Classical",
+      "count": 5
     },
     {
       "name": "World",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Reggae",
@@ -202,146 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAe8Jf",
-      "artist": "San Francisco Gay Men's Chorus",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_KgWoMQ2",
-      "artist": "Earlybirds Club",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_2ejmndl",
-      "artist": "Trivium",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_2NKhFEa",
-      "artist": "The String Cheese Incident",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_5925f5N",
-      "artist": "John Summit",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8IbgCQT",
-      "artist": "4 Lads From Liverpool",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "cancelled"
-    },
-    {
-      "id": "Z7r9jZ1AAe8J4",
-      "artist": "San Francisco Gay Men's Chorus",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfCoOV",
-      "artist": "Slow Joy/ aWannabe/ Trip Dive",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_9C19FdV",
-      "artist": "Rex Foundation Benefit",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_88s7zuR",
-      "artist": "it's murph",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvJqA",
-      "artist": "Kamasi Washington",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7J47t",
-      "artist": "Melvin Seals and JGB",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_3DFyx0L",
-      "artist": "Gary Allan",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "1A9ZkffGkeBmCOT",
-      "artist": "Grasshopper",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afu84f",
-      "artist": "House of Heavy",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afaekf",
-      "artist": "Dragon Smoke",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfG6vV",
-      "artist": "Tommy Fleece + Reserv",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7E46",
-      "artist": "Zingara",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvtvd",
-      "artist": "Midnight Tyrannosaurus",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvoQe",
-      "artist": "Demola",
-      "date": "Sat Dec 5",
-      "localDate": "2026-12-05",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1A70s8N",
       "artist": "Helene Grimaud",
@@ -3771,7 +3631,42 @@
       "date": "Thu Mar 4",
       "localDate": "2027-03-04",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8U7f",
+      "artist": "Grieves",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pv_e",
+      "artist": "Jewels of the Nile",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_4rLoRde",
+      "artist": "They Might Be Giants",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_vF",
+      "artist": "Umphrey's McGee",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_4rL4TdY",
+      "artist": "They Might Be Giants",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 511
+  "eventCount": 496
 }
