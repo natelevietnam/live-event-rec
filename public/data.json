@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-06T21:04:53.367Z",
+  "generatedAt": "2026-12-07T09:26:32.091Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,33 +36,33 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-06T21:04:53Z",
-      "endDateTime": "2027-03-06T21:04:53Z"
+      "startDateTime": "2026-12-07T09:26:32Z",
+      "endDateTime": "2027-03-07T09:26:32Z"
     },
-    "eventsConsidered": 496,
-    "eventsReported": 496,
+    "eventsConsidered": 500,
+    "eventsReported": 500,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 119
+      "count": 118
     },
     {
       "name": "Other",
-      "count": 110
+      "count": 109
     },
     {
       "name": "Alternative",
       "count": 58
     },
     {
-      "name": "Pop",
-      "count": 37
+      "name": "Dance/Electronic",
+      "count": 36
     },
     {
-      "name": "Dance/Electronic",
-      "count": 35
+      "name": "Pop",
+      "count": 34
     },
     {
       "name": "Hip-Hop/Rap",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Folk",
-      "count": 14
+      "count": 15
     },
     {
       "name": "R&B",
@@ -81,24 +81,24 @@
       "count": 12
     },
     {
-      "name": "Latin",
-      "count": 12
-    },
-    {
       "name": "Country",
       "count": 11
     },
     {
       "name": "Jazz",
-      "count": 8
+      "count": 11
+    },
+    {
+      "name": "Latin",
+      "count": 11
     },
     {
       "name": "Metal",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Miscellaneous",
-      "count": 7
+      "count": 9
     },
     {
       "name": "Classical",
@@ -160,11 +160,11 @@
       "weekday": "Sunday",
       "venue": "Fox Theater - Oakland",
       "city": "Oakland",
-      "score": 54,
-      "raw": 46,
+      "score": 61,
+      "raw": 52,
       "scoredOutOf": 85,
       "reason": "Adjacent to Snoop Dogg. 14 days out. Oakland venue, Sunday.",
-      "urgent": false,
+      "urgent": true,
       "breakdown": {
         "taste": {
           "points": 20,
@@ -178,7 +178,7 @@
           "matchedOn": "E-40"
         },
         "urgency": {
-          "points": 12,
+          "points": 18,
           "max": 20,
           "driver": "proximity",
           "state": "onSaleNow",
@@ -187,7 +187,7 @@
           "presaleName": null,
           "daysUntilOnsale": 0,
           "daysUntilShow": 14,
-          "imminent": false
+          "imminent": true
         },
         "effort": {
           "points": 14,
@@ -202,111 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "Z7r9jZ1A70s8N",
-      "artist": "Helene Grimaud",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfCoPV",
-      "artist": "Slow Joy, aWannabe, Casino Youth",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_KAvJHkT",
-      "artist": "Circle Jerks",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGbG7",
-      "artist": "The Tammy L. Hall Trio Presents: Here's To Shirley! A Tribute to Shirley Horn.",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZbg9ir1-u",
-      "artist": "RUSH",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8-v7",
-      "artist": "my point of you/ Star 99/ Grad Nite/16-millimeter shrine",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afapj0",
-      "artist": "Fireworks",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "1Ae0Z_oGkiaN-ZW",
-      "artist": "Geordie Kieffer",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af1o-f",
-      "artist": "Geordie Kieffer",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAv4Ft",
-      "artist": "Ripe",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFAb0",
-      "artist": "Squirrel Nut Zippers",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_1UDxFhX",
-      "artist": "Gracie Abrams",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAZbqF",
-      "artist": "Chase Petra",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_FF8nCI2",
-      "artist": "Pablo Cruise",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_GEbY5kj",
-      "artist": "Alicia Villarreal",
-      "date": "Sun Dec 6",
-      "localDate": "2026-12-06",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AA7ej6",
       "artist": "The James Hunter Six",
@@ -2709,6 +2604,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4efZK",
+      "artist": "TRIPLE SHOT OF ROCK",
+      "date": "Sat Feb 6",
+      "localDate": "2027-02-06",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1AfGY_7",
       "artist": "Romare",
       "date": "Sat Feb 6",
@@ -3087,6 +2989,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4eKjS",
+      "artist": "Andrea McArdle",
+      "date": "Fri Feb 19",
+      "localDate": "2027-02-19",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_pByF1oz",
       "artist": "Gabriel Jacoby",
       "date": "Fri Feb 19",
@@ -3124,6 +3033,13 @@
     {
       "id": "G5vYZ_pK00s0_",
       "artist": "Railroad Earth",
+      "date": "Sat Feb 20",
+      "localDate": "2027-02-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eKqd",
+      "artist": "Andrea McArdle",
       "date": "Sat Feb 20",
       "localDate": "2027-02-20",
       "reason": "no taste match"
@@ -3381,6 +3297,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4eK-S",
+      "artist": "Ben Jones",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1A7Pe0f",
       "artist": "Wailin' Jennys",
       "date": "Fri Feb 26",
@@ -3439,6 +3362,13 @@
     {
       "id": "Z7r9jZ1A7Pv_Z",
       "artist": "Jewels of the Nile",
+      "date": "Sat Feb 27",
+      "localDate": "2027-02-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eKxd",
+      "artist": "Ben Jones",
       "date": "Sat Feb 27",
       "localDate": "2027-02-27",
       "reason": "no taste match"
@@ -3619,6 +3549,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4eKqK",
+      "artist": "Marilyn Maye",
+      "date": "Thu Mar 4",
+      "localDate": "2027-03-04",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_9N-D8Bc",
       "artist": "Ricardo Arjona",
       "date": "Thu Mar 4",
@@ -3654,6 +3591,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4eKqN",
+      "artist": "Marilyn Maye",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAA_vF",
       "artist": "Umphrey's McGee",
       "date": "Fri Mar 5",
@@ -3666,7 +3610,91 @@
       "date": "Fri Mar 5",
       "localDate": "2027-03-05",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pvby",
+      "artist": "Jewels of the Nile",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4e7AN",
+      "artist": "Organectomy",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_4c933Lx",
+      "artist": "Frank Turner & the Sleeping Souls",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7tG-",
+      "artist": "Frank Turner & the Sleeping Souls",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_4rLK2du",
+      "artist": "They Might Be Giants",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pvbz",
+      "artist": "Jewels of the Nile",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAKPJ",
+      "artist": "Melvin Seals and JGB",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAe_Gp",
+      "artist": "Chelsea Cutler",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_4ePQjox",
+      "artist": "2hollis",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eKqS",
+      "artist": "Marilyn Maye",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_Krz5JAF",
+      "artist": "Fantasia",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfGYj7",
+      "artist": "Rayland Baxter",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 496
+  "eventCount": 500
 }
