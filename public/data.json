@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-07T09:26:32.091Z",
+  "generatedAt": "2026-12-08T02:46:44.154Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,33 +36,33 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-07T09:26:32Z",
-      "endDateTime": "2027-03-07T09:26:32Z"
+      "startDateTime": "2026-12-08T02:46:44Z",
+      "endDateTime": "2027-03-08T02:46:44Z"
     },
-    "eventsConsidered": 500,
-    "eventsReported": 500,
+    "eventsConsidered": 510,
+    "eventsReported": 510,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 118
+      "count": 121
     },
     {
       "name": "Other",
-      "count": 109
+      "count": 111
     },
     {
       "name": "Alternative",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Dance/Electronic",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Pop",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Hip-Hop/Rap",
@@ -82,7 +82,7 @@
     },
     {
       "name": "Country",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Jazz",
@@ -93,11 +93,11 @@
       "count": 11
     },
     {
-      "name": "Metal",
-      "count": 9
+      "name": "Miscellaneous",
+      "count": 10
     },
     {
-      "name": "Miscellaneous",
+      "name": "Metal",
       "count": 9
     },
     {
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 14 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 13 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 14,
+          "daysUntilShow": 13,
           "imminent": true
         },
         "effort": {
@@ -2457,6 +2457,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4efaN",
+      "artist": "ONEWE",
+      "date": "Tue Feb 2",
+      "localDate": "2027-02-02",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZb9KZz0fW",
       "artist": "Christine D'Clario",
       "date": "Tue Feb 2",
@@ -2933,8 +2940,22 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_b26dRvo",
+      "artist": "Rhett Miller",
+      "date": "Wed Feb 17",
+      "localDate": "2027-02-17",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1A70o1d",
       "artist": "The Bouncing Souls",
+      "date": "Wed Feb 17",
+      "localDate": "2027-02-17",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAUp3",
+      "artist": "L.A.B",
       "date": "Wed Feb 17",
       "localDate": "2027-02-17",
       "reason": "no taste match"
@@ -3096,6 +3117,13 @@
     {
       "id": "G5vYZ_b6m3OT-",
       "artist": "Lennon Stella",
+      "date": "Sun Feb 21",
+      "localDate": "2027-02-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4ev0d",
+      "artist": "Destroyer",
       "date": "Sun Feb 21",
       "localDate": "2027-02-21",
       "reason": "no taste match"
@@ -3311,8 +3339,22 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bGBOeFq",
+      "artist": "Whitey Morgan & the 78s",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Afudaf",
       "artist": "Jack Kays and his Band",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eaAd",
+      "artist": "CAPYAC",
       "date": "Fri Feb 26",
       "localDate": "2027-02-26",
       "reason": "no taste match"
@@ -3423,8 +3465,22 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4eo7d",
+      "artist": "Jason Lytle",
+      "date": "Sun Feb 28",
+      "localDate": "2027-02-28",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_K5AhPqF",
       "artist": "James Marriott",
+      "date": "Sun Feb 28",
+      "localDate": "2027-02-28",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4e8vd",
+      "artist": "Carpool Tunnel",
       "date": "Sun Feb 28",
       "localDate": "2027-02-28",
       "reason": "no taste match"
@@ -3694,7 +3750,21 @@
       "date": "Sat Mar 6",
       "localDate": "2027-03-06",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7Jbz",
+      "artist": "The Rock and Roll Playhouse",
+      "date": "Sun Mar 7",
+      "localDate": "2027-03-07",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7PdOM",
+      "artist": "Jewels of the Nile",
+      "date": "Sun Mar 7",
+      "localDate": "2027-03-07",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 500
+  "eventCount": 510
 }
