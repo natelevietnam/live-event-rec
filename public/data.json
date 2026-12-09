@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-08T23:54:25.297Z",
+  "generatedAt": "2026-12-09T12:20:45.794Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,44 +36,44 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-08T23:54:25Z",
-      "endDateTime": "2027-03-08T23:54:25Z"
+      "startDateTime": "2026-12-09T12:20:45Z",
+      "endDateTime": "2027-03-09T12:20:45Z"
     },
-    "eventsConsidered": 516,
-    "eventsReported": 516,
+    "eventsConsidered": 505,
+    "eventsReported": 505,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 125
+      "count": 123
     },
     {
       "name": "Other",
-      "count": 113
+      "count": 111
     },
     {
       "name": "Alternative",
-      "count": 57
+      "count": 54
     },
     {
       "name": "Dance/Electronic",
-      "count": 38
+      "count": 37
     },
     {
       "name": "Pop",
-      "count": 34
+      "count": 31
     },
     {
       "name": "Hip-Hop/Rap",
       "count": 28
     },
     {
-      "name": "Folk",
-      "count": 15
+      "name": "R&B",
+      "count": 16
     },
     {
-      "name": "R&B",
+      "name": "Folk",
       "count": 15
     },
     {
@@ -101,12 +101,12 @@
       "count": 9
     },
     {
-      "name": "Classical",
+      "name": "World",
       "count": 5
     },
     {
-      "name": "World",
-      "count": 5
+      "name": "Classical",
+      "count": 4
     },
     {
       "name": "Reggae",
@@ -202,90 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAvoQv",
-      "artist": "Spanish Harlem Orchestra",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8mLA54u",
-      "artist": "Frost Children",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFkr7",
-      "artist": "HARBOUR",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4Zd1d",
-      "artist": "Why?",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4ZwfS",
-      "artist": "Wishy",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfuvG0",
-      "artist": "Kumo 99, Begging Dog",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfuOaV",
-      "artist": "Sasha Alex Sloan",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "cancelled"
-    },
-    {
-      "id": "G5vYZ_1U8_jNx",
-      "artist": "Angine de Poitrine",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_o57uAU0",
-      "artist": "Triumph",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "cancelled"
-    },
-    {
-      "id": "Z7r9jZ1AAvyZt",
-      "artist": "The James Hunter Six",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFECf",
-      "artist": "Karaoke Tuesday",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAsxe",
-      "artist": "Frost Children",
-      "date": "Tue Dec 8",
-      "localDate": "2026-12-08",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_pYOxWoe",
       "artist": "Movie",
@@ -3416,6 +3332,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bO6CSsR",
+      "artist": "Tribute To Motown",
+      "date": "Sat Feb 27",
+      "localDate": "2027-02-27",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAA_vk",
       "artist": "Zepparella",
       "date": "Sat Feb 27",
@@ -3808,5 +3731,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 516
+  "eventCount": 505
 }
