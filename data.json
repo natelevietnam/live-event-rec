@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-09T12:20:45.794Z",
+  "generatedAt": "2026-12-10T03:56:13.952Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-09T12:20:45Z",
-      "endDateTime": "2027-03-09T12:20:45Z"
+      "startDateTime": "2026-12-10T03:56:13Z",
+      "endDateTime": "2027-03-10T03:56:13Z"
     },
-    "eventsConsidered": 505,
-    "eventsReported": 505,
+    "eventsConsidered": 508,
+    "eventsReported": 508,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 123
+      "count": 122
     },
     {
       "name": "Other",
@@ -58,11 +58,11 @@
     },
     {
       "name": "Dance/Electronic",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Pop",
-      "count": 31
+      "count": 30
     },
     {
       "name": "Hip-Hop/Rap",
@@ -86,11 +86,11 @@
     },
     {
       "name": "Jazz",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Latin",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Miscellaneous",
@@ -98,11 +98,11 @@
     },
     {
       "name": "Metal",
-      "count": 9
+      "count": 10
     },
     {
       "name": "World",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Classical",
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 12 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 11 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 12,
+          "daysUntilShow": 11,
           "imminent": true
         },
         "effort": {
@@ -203,27 +203,6 @@
   ],
   "cut": [
     {
-      "id": "G5vYZ_pYOxWoe",
-      "artist": "Movie",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfZwjf",
-      "artist": "Open Mic Night",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_oSOdrr2",
-      "artist": "ONEUS",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
       "id": "rZ7HnEZ1Afa7F0",
       "artist": "feeble little horse",
       "date": "Wed Dec 9",
@@ -232,7 +211,7 @@
     },
     {
       "id": "rZ7HnEZ1AfFkG0",
-      "artist": "Roe Kapara",
+      "artist": "Father Of Peace",
       "date": "Wed Dec 9",
       "localDate": "2026-12-09",
       "reason": "no taste match"
@@ -277,7 +256,7 @@
       "artist": "Jamey Johnson",
       "date": "Wed Dec 9",
       "localDate": "2026-12-09",
-      "reason": "no taste match"
+      "reason": "cancelled"
     },
     {
       "id": "rZ7HnEZ1AfC7OV",
@@ -365,7 +344,7 @@
     },
     {
       "id": "rZ7HnEZ1AfG4x7",
-      "artist": "Sleepwalk/ Drought/ No Lights Caged View",
+      "artist": "Sleepwalk / No Lights / Caged View",
       "date": "Fri Dec 11",
       "localDate": "2026-12-11",
       "reason": "no taste match"
@@ -940,6 +919,13 @@
     {
       "id": "rZ7HnEZ1AfCZof",
       "artist": "Nueve Lio",
+      "date": "Sat Dec 19",
+      "localDate": "2026-12-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAw7_",
+      "artist": "Emo Nite",
       "date": "Sat Dec 19",
       "localDate": "2026-12-19",
       "reason": "no taste match"
@@ -2226,6 +2212,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bN-3XxX",
+      "artist": "Punchis Banda Rave",
+      "date": "Fri Jan 29",
+      "localDate": "2027-01-29",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AA7Kfw",
       "artist": "Ty Segall",
       "date": "Fri Jan 29",
@@ -2277,6 +2270,13 @@
     {
       "id": "rZ7HnEZ1Af8aqV",
       "artist": "Kawaii Rave",
+      "date": "Sat Jan 30",
+      "localDate": "2027-01-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "1A9ZkpFGkewvRug",
+      "artist": "Patrick Tam",
       "date": "Sat Jan 30",
       "localDate": "2027-01-30",
       "reason": "no taste match"
@@ -2417,6 +2417,20 @@
     {
       "id": "Z7r9jZ1AAAbJd",
       "artist": "Fred Tackett",
+      "date": "Thu Feb 4",
+      "localDate": "2027-02-04",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bN62irE",
+      "artist": "Jon Cleary & the Absolute Monster Gentlemen",
+      "date": "Thu Feb 4",
+      "localDate": "2027-02-04",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_brbfEKx",
+      "artist": "Chuyin",
       "date": "Thu Feb 4",
       "localDate": "2027-02-04",
       "reason": "no taste match"
@@ -3122,6 +3136,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4eauS",
+      "artist": "Life of Agony",
+      "date": "Wed Feb 24",
+      "localDate": "2027-02-24",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_8QpmhXt",
       "artist": "The Simon & Garfunkel Story (Touring)",
       "date": "Wed Feb 24",
@@ -3731,5 +3752,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 505
+  "eventCount": 508
 }
