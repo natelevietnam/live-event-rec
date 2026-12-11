@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-10T03:56:13.952Z",
+  "generatedAt": "2026-12-11T06:23:37.888Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-10T03:56:13Z",
-      "endDateTime": "2027-03-10T03:56:13Z"
+      "startDateTime": "2026-12-11T06:23:37Z",
+      "endDateTime": "2027-03-11T06:23:37Z"
     },
-    "eventsConsidered": 508,
-    "eventsReported": 508,
+    "eventsConsidered": 510,
+    "eventsReported": 510,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 122
+      "count": 121
     },
     {
       "name": "Other",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 30
+      "count": 32
     },
     {
       "name": "Hip-Hop/Rap",
@@ -70,27 +70,27 @@
     },
     {
       "name": "R&B",
-      "count": 16
+      "count": 19
     },
     {
       "name": "Folk",
-      "count": 15
-    },
-    {
-      "name": "Blues",
-      "count": 12
+      "count": 14
     },
     {
       "name": "Country",
       "count": 12
     },
     {
-      "name": "Jazz",
+      "name": "Latin",
       "count": 12
     },
     {
-      "name": "Latin",
-      "count": 12
+      "name": "Blues",
+      "count": 11
+    },
+    {
+      "name": "Jazz",
+      "count": 11
     },
     {
       "name": "Miscellaneous",
@@ -102,7 +102,7 @@
     },
     {
       "name": "World",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Classical",
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 11 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 10 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 11,
+          "daysUntilShow": 10,
           "imminent": true
         },
         "effort": {
@@ -202,118 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1Afa7F0",
-      "artist": "feeble little horse",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFkG0",
-      "artist": "Father Of Peace",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_ud64RQU",
-      "artist": "The Jayhawks",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAv9fU",
-      "artist": "The Strike",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_FljpPHE",
-      "artist": "The Pineapple Thief",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAbPN",
-      "artist": "Mondo Cozmo",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_ogD_pz6",
-      "artist": "Save Ferris",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_GkymCSV",
-      "artist": "Jamey Johnson",
-      "date": "Wed Dec 9",
-      "localDate": "2026-12-09",
-      "reason": "cancelled"
-    },
-    {
-      "id": "rZ7HnEZ1AfC7OV",
-      "artist": "El Vez",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7ej3",
-      "artist": "David Benoit",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af0UZN",
-      "artist": "feeble little horse",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfaO-f",
-      "artist": "Sam Quealy",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_53UKNHh",
-      "artist": "Strawberry Guy",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7PfoA",
-      "artist": "Oliver Hazard",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7PSrk",
-      "artist": "The Wooten Brothers",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_fLCdL-r",
-      "artist": "Buckethead",
-      "date": "Thu Dec 10",
-      "localDate": "2026-12-10",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_aMbKo0B",
       "artist": "Olivia Rodrigo",
@@ -798,6 +686,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bKGpSFb",
+      "artist": "Faith No More",
+      "date": "Fri Dec 18",
+      "localDate": "2026-12-18",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_3TKcd9P",
       "artist": "Elvin Bishop",
       "date": "Fri Dec 18",
@@ -821,6 +716,13 @@
     {
       "id": "Z7r9jZ1AAvbkA",
       "artist": "Milk & Bone",
+      "date": "Fri Dec 18",
+      "localDate": "2026-12-18",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47Ajd",
+      "artist": "House of Funk",
       "date": "Fri Dec 18",
       "localDate": "2026-12-18",
       "reason": "no taste match"
@@ -938,15 +840,15 @@
       "reason": "no taste match"
     },
     {
-      "id": "Z7r9jZ1AAe4Q6",
-      "artist": "The Mother Hips",
+      "id": "Z7r9jZ1AAZkPb",
+      "artist": "Elf in Concert",
       "date": "Sun Dec 20",
       "localDate": "2026-12-20",
       "reason": "no taste match"
     },
     {
-      "id": "Z7r9jZ1AAZkPb",
-      "artist": "Elf in Concert",
+      "id": "Z7r9jZ1AAe4Q6",
+      "artist": "The Mother Hips",
       "date": "Sun Dec 20",
       "localDate": "2026-12-20",
       "reason": "no taste match"
@@ -1295,6 +1197,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAA0Ot",
+      "artist": "JSTJR",
+      "date": "Thu Dec 31",
+      "localDate": "2026-12-31",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AA79aY",
       "artist": "Mustache Harbor",
       "date": "Thu Dec 31",
@@ -1360,6 +1269,13 @@
     {
       "id": "G5vYZ_2MrSP3Q",
       "artist": "Lord Huron",
+      "date": "Sun Jan 3",
+      "localDate": "2027-01-03",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAVGY",
+      "artist": "Nora En Pure",
       "date": "Sun Jan 3",
       "localDate": "2027-01-03",
       "reason": "no taste match"
@@ -1513,7 +1429,7 @@
     },
     {
       "id": "rZ7HnEZ1AfGwCf",
-      "artist": "Mimosas & Motown: Sunday Brunch January 10th Brunch in Anzu at 11:30 AM / Show at 12:45 PM",
+      "artist": "Sunday Brunch! Mimosas, Motown, & Top Shelf Classics January 10th Brunch in Anzu at 11:30 AM / Show at 12:45 PM",
       "date": "Sun Jan 10",
       "localDate": "2027-01-10",
       "reason": "no taste match"
@@ -1640,6 +1556,13 @@
     {
       "id": "Z7r9jZ1A70Iuy",
       "artist": "Book of Love",
+      "date": "Fri Jan 15",
+      "localDate": "2027-01-15",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47Z7d",
+      "artist": "Shot of Grace + Zeromind + Tired Grandfather",
       "date": "Fri Jan 15",
       "localDate": "2027-01-15",
       "reason": "no taste match"
@@ -2398,7 +2321,7 @@
       "artist": "Montana 700 — The Reminiscing Tour",
       "date": "Thu Feb 4",
       "localDate": "2027-02-04",
-      "reason": "no taste match"
+      "reason": "cancelled"
     },
     {
       "id": "Z7r9jZ1AAe4QK",
@@ -2780,7 +2703,7 @@
     },
     {
       "id": "rZ7HnEZ1AfGP70",
-      "artist": "Aubory Bugg",
+      "artist": "Aubory Bugg with August James",
       "date": "Sat Feb 13",
       "localDate": "2027-02-13",
       "reason": "no taste match"
@@ -3598,6 +3521,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4e93d",
+      "artist": "Skyway Man",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_4rL4TdY",
       "artist": "They Might Be Giants",
       "date": "Fri Mar 5",
@@ -3670,6 +3600,13 @@
     {
       "id": "rZ7HnEZ1A4eKqS",
       "artist": "Marilyn Maye",
+      "date": "Sat Mar 6",
+      "localDate": "2027-03-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bxHthPl",
+      "artist": "Yasuharu Takanashi",
       "date": "Sat Mar 6",
       "localDate": "2027-03-06",
       "reason": "no taste match"
@@ -3750,7 +3687,84 @@
       "date": "Sun Mar 7",
       "localDate": "2027-03-07",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_3T0dUAS",
+      "artist": "strongboi",
+      "date": "Tue Mar 9",
+      "localDate": "2027-03-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vfud",
+      "artist": "Temper City",
+      "date": "Tue Mar 9",
+      "localDate": "2027-03-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfPVfN",
+      "artist": "strongboi",
+      "date": "Tue Mar 9",
+      "localDate": "2027-03-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_fXTPve2",
+      "artist": "49 Winchester",
+      "date": "Tue Mar 9",
+      "localDate": "2027-03-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfFE77",
+      "artist": "Karaoke Tuesday",
+      "date": "Tue Mar 9",
+      "localDate": "2027-03-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_fwqNFyL",
+      "artist": "Haken",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afus70",
+      "artist": "Katherine Li",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vYxK",
+      "artist": "Beach Weather",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4e4Od",
+      "artist": "Golden Cats",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfGdO7",
+      "artist": "Christian Kuria",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_fH0gQZ5",
+      "artist": "CHVRCHES",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 508
+  "eventCount": 510
 }
