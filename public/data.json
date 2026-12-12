@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-11T06:23:37.888Z",
+  "generatedAt": "2026-12-12T06:21:10.660Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-11T06:23:37Z",
-      "endDateTime": "2027-03-11T06:23:37Z"
+      "startDateTime": "2026-12-12T06:21:10Z",
+      "endDateTime": "2027-03-12T06:21:10Z"
     },
-    "eventsConsidered": 510,
-    "eventsReported": 510,
+    "eventsConsidered": 506,
+    "eventsReported": 506,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 121
+      "count": 123
     },
     {
       "name": "Other",
-      "count": 111
+      "count": 107
     },
     {
       "name": "Alternative",
-      "count": 54
+      "count": 53
     },
     {
       "name": "Dance/Electronic",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Hip-Hop/Rap",
@@ -70,11 +70,11 @@
     },
     {
       "name": "R&B",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Folk",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Country",
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 10 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 9 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 10,
+          "daysUntilShow": 9,
           "imminent": true
         },
         "effort": {
@@ -202,83 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "G5vYZ_aMbKo0B",
-      "artist": "Olivia Rodrigo",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4veaK",
-      "artist": "The Slackers",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8eGV",
-      "artist": "Pig City",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_K7kovVZ",
-      "artist": "Lucius",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfG4x7",
-      "artist": "Sleepwalk / No Lights / Caged View",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_3kAZh9E",
-      "artist": "Jorma Kaukonen",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvzfx",
-      "artist": "Trippie Redd",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af13vV",
-      "artist": "Katya Smirnoff-Skyy",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvo_M",
-      "artist": "ConFunkShun",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af0oeK",
-      "artist": "THE BOBBY LEES",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvo_U",
-      "artist": "ConFunkShun",
-      "date": "Fri Dec 11",
-      "localDate": "2026-12-11",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1A4vpfK",
       "artist": "The Official Santa Con SF Bar Crawl",
@@ -2184,6 +2107,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bREyarM",
+      "artist": "Day 26",
+      "date": "Sat Jan 30",
+      "localDate": "2027-01-30",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAA3ab",
       "artist": "North Mississippi Allstars",
       "date": "Sat Jan 30",
@@ -2270,6 +2200,13 @@
     {
       "id": "rZ7HnEZ1A4efaN",
       "artist": "ONEWE",
+      "date": "Tue Feb 2",
+      "localDate": "2027-02-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAMj8",
+      "artist": "Dogstar",
       "date": "Tue Feb 2",
       "localDate": "2027-02-02",
       "reason": "no taste match"
@@ -2997,7 +2934,7 @@
     },
     {
       "id": "rZ7HnEZ1AfC3af",
-      "artist": "Lady Radiator",
+      "artist": "Lorraine",
       "date": "Mon Feb 22",
       "localDate": "2027-02-22",
       "reason": "no taste match"
@@ -3764,7 +3701,42 @@
       "date": "Wed Mar 10",
       "localDate": "2027-03-10",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afo6r7",
+      "artist": "SML",
+      "date": "Thu Mar 11",
+      "localDate": "2027-03-11",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eaFd",
+      "artist": "Rebounder — The \"Downtown People\" Tour",
+      "date": "Thu Mar 11",
+      "localDate": "2027-03-11",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_php4sdr",
+      "artist": "Grace Potter",
+      "date": "Thu Mar 11",
+      "localDate": "2027-03-11",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_4fqHxKB",
+      "artist": "Penelope Road",
+      "date": "Thu Mar 11",
+      "localDate": "2027-03-11",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_vf",
+      "artist": "The Garcia Project",
+      "date": "Thu Mar 11",
+      "localDate": "2027-03-11",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 510
+  "eventCount": 506
 }
