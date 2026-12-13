@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-12T06:21:10.660Z",
+  "generatedAt": "2026-12-13T05:02:11.940Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,48 +36,56 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-12T06:21:10Z",
-      "endDateTime": "2027-03-12T06:21:10Z"
+      "startDateTime": "2026-12-13T05:02:11Z",
+      "endDateTime": "2027-03-13T05:02:11Z"
     },
-    "eventsConsidered": 506,
-    "eventsReported": 506,
+    "eventsConsidered": 497,
+    "eventsReported": 497,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 123
+      "count": 119
     },
     {
       "name": "Other",
-      "count": 107
+      "count": 105
     },
     {
       "name": "Alternative",
-      "count": 53
+      "count": 55
     },
     {
       "name": "Dance/Electronic",
-      "count": 38
+      "count": 37
     },
     {
       "name": "Pop",
-      "count": 31
+      "count": 29
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 28
+      "count": 27
     },
     {
       "name": "R&B",
       "count": 20
     },
     {
-      "name": "Folk",
-      "count": 13
+      "name": "Blues",
+      "count": 12
     },
     {
       "name": "Country",
+      "count": 12
+    },
+    {
+      "name": "Folk",
+      "count": 12
+    },
+    {
+      "name": "Jazz",
       "count": 12
     },
     {
@@ -85,20 +93,12 @@
       "count": 12
     },
     {
-      "name": "Blues",
-      "count": 11
-    },
-    {
-      "name": "Jazz",
-      "count": 11
-    },
-    {
       "name": "Miscellaneous",
       "count": 11
     },
     {
       "name": "Metal",
-      "count": 10
+      "count": 8
     },
     {
       "name": "World",
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 9 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 8 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 9,
+          "daysUntilShow": 8,
           "imminent": true
         },
         "effort": {
@@ -202,97 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1A4vpfK",
-      "artist": "The Official Santa Con SF Bar Crawl",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGEq0",
-      "artist": "Authority Zero",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afa7O7",
-      "artist": "Suicide Silence",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_aMbfsP1",
-      "artist": "Olivia Rodrigo",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_50UZ11w",
-      "artist": "DragonForce",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A70gaP",
-      "artist": "DragonForce",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_G3WCt2E",
-      "artist": "Tiny Habits",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4ZYPS",
-      "artist": "Daine/ Eilish Constance",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_3kAvh9s",
-      "artist": "Jorma Kaukonen",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af13e7",
-      "artist": "Katya Smirnoff-Skyy",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_uk9C1cy",
-      "artist": "Virtual Riot",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4ZpGK",
-      "artist": "the olllam",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "cancelled"
-    },
-    {
-      "id": "Z7r9jZ1AAZMaE",
-      "artist": "Svdden Death",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAZ9ZS",
       "artist": "ConFunkShun",
@@ -3736,7 +3645,35 @@
       "date": "Thu Mar 11",
       "localDate": "2027-03-11",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_fBHBmO3",
+      "artist": "Daniel Donato",
+      "date": "Fri Mar 12",
+      "localDate": "2027-03-12",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_AJ",
+      "artist": "G. Love & Special Sauce",
+      "date": "Fri Mar 12",
+      "localDate": "2027-03-12",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_KdOo4Uw",
+      "artist": "40 Fingers",
+      "date": "Fri Mar 12",
+      "localDate": "2027-03-12",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afovrf",
+      "artist": "Rio Romeo",
+      "date": "Fri Mar 12",
+      "localDate": "2027-03-12",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 506
+  "eventCount": 497
 }
