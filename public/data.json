@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-13T05:02:11.940Z",
+  "generatedAt": "2026-12-14T04:07:46.747Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,21 +36,21 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-13T05:02:11Z",
-      "endDateTime": "2027-03-13T05:02:11Z"
+      "startDateTime": "2026-12-14T04:07:46Z",
+      "endDateTime": "2027-03-14T04:07:46Z"
     },
-    "eventsConsidered": 497,
-    "eventsReported": 497,
+    "eventsConsidered": 495,
+    "eventsReported": 495,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 119
+      "count": 120
     },
     {
       "name": "Other",
-      "count": 105
+      "count": 103
     },
     {
       "name": "Alternative",
@@ -58,11 +58,11 @@
     },
     {
       "name": "Dance/Electronic",
-      "count": 37
+      "count": 36
     },
     {
       "name": "Pop",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Hip-Hop/Rap",
@@ -71,6 +71,10 @@
     {
       "name": "R&B",
       "count": 20
+    },
+    {
+      "name": "Jazz",
+      "count": 13
     },
     {
       "name": "Blues",
@@ -82,15 +86,11 @@
     },
     {
       "name": "Folk",
-      "count": 12
-    },
-    {
-      "name": "Jazz",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Latin",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Miscellaneous",
@@ -102,7 +102,7 @@
     },
     {
       "name": "World",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Classical",
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 8 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 7 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 8,
+          "daysUntilShow": 7,
           "imminent": true
         },
         "effort": {
@@ -203,78 +203,8 @@
   ],
   "cut": [
     {
-      "id": "Z7r9jZ1AAZ9ZS",
-      "artist": "ConFunkShun",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4vE1K",
-      "artist": "AFTER PARTY FOR DAINE",
-      "date": "Sat Dec 12",
-      "localDate": "2026-12-12",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_GXupJw-",
-      "artist": "Yaelokre",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
       "id": "rZ7HnEZ1A4vPvS",
       "artist": "Bay Area Bands Winter Showcase",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAZ9aZ",
-      "artist": "ConFunkShun",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af0fjN",
-      "artist": "Swervedriver",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_3kAelbe",
-      "artist": "Jorma Kaukonen",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A70UoJ",
-      "artist": "Matt Hansen",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGdjV",
-      "artist": "JD McPherson",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_K5u39Zk",
-      "artist": "Spike and the Gimme Gimmes",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8jd0kWO",
-      "artist": "Silvestre Dangond",
       "date": "Sun Dec 13",
       "localDate": "2026-12-13",
       "reason": "no taste match"
@@ -1220,13 +1150,6 @@
     {
       "id": "Z7r9jZ1A7-U36",
       "artist": "Anna von Hausswolff",
-      "date": "Sat Jan 9",
-      "localDate": "2027-01-09",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_9E2gcAr",
-      "artist": "Crossroads - Eric Clapton Tribute Band",
       "date": "Sat Jan 9",
       "localDate": "2027-01-09",
       "reason": "no taste match"
@@ -2751,6 +2674,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bMNkqw4",
+      "artist": "Brotherhood  - A Doobie Brothers Tribute Band",
+      "date": "Sat Feb 20",
+      "localDate": "2027-02-20",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_K6cIDVV",
       "artist": "Los Tigres del Norte",
       "date": "Sat Feb 20",
@@ -3673,7 +3603,63 @@
       "date": "Fri Mar 12",
       "localDate": "2027-03-12",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vKJd",
+      "artist": "Gvllow",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_pPQswad",
+      "artist": "Grace Potter",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfGgkf",
+      "artist": "Surfer Girl",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_pC2Ap97",
+      "artist": "Beach Bunny",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_8m-XDUq",
+      "artist": "Chris Mitchell",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAbJK",
+      "artist": "Cursive",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_As",
+      "artist": "Young Dubliners",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bA8ylJA",
+      "artist": "MATISYAHU",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 497
+  "eventCount": 495
 }
