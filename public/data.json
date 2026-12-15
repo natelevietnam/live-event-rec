@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-14T04:07:46.747Z",
+  "generatedAt": "2026-12-15T10:33:08.795Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-14T04:07:46Z",
-      "endDateTime": "2027-03-14T04:07:46Z"
+      "startDateTime": "2026-12-15T10:33:08Z",
+      "endDateTime": "2027-03-15T10:33:08Z"
     },
-    "eventsConsidered": 495,
-    "eventsReported": 495,
+    "eventsConsidered": 508,
+    "eventsReported": 508,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 120
+      "count": 123
     },
     {
       "name": "Other",
-      "count": 103
+      "count": 105
     },
     {
       "name": "Alternative",
-      "count": 55
+      "count": 57
     },
     {
       "name": "Dance/Electronic",
@@ -62,31 +62,27 @@
     },
     {
       "name": "Pop",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 27
+      "count": 26
     },
     {
       "name": "R&B",
-      "count": 20
+      "count": 21
+    },
+    {
+      "name": "Blues",
+      "count": 14
+    },
+    {
+      "name": "Country",
+      "count": 14
     },
     {
       "name": "Jazz",
       "count": 13
-    },
-    {
-      "name": "Blues",
-      "count": 12
-    },
-    {
-      "name": "Country",
-      "count": 12
-    },
-    {
-      "name": "Folk",
-      "count": 11
     },
     {
       "name": "Latin",
@@ -97,11 +93,15 @@
       "count": 11
     },
     {
-      "name": "Metal",
-      "count": 8
+      "name": "Folk",
+      "count": 10
     },
     {
       "name": "World",
+      "count": 9
+    },
+    {
+      "name": "Metal",
       "count": 8
     },
     {
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 7 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 6 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 7,
+          "daysUntilShow": 6,
           "imminent": true
         },
         "effort": {
@@ -202,34 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1A4vPvS",
-      "artist": "Bay Area Bands Winter Showcase",
-      "date": "Sun Dec 13",
-      "localDate": "2026-12-13",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA748a",
-      "artist": "Mike Stern",
-      "date": "Mon Dec 14",
-      "localDate": "2026-12-14",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfaaQ7",
-      "artist": "Willi Carlisle",
-      "date": "Mon Dec 14",
-      "localDate": "2026-12-14",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_Kh8Ba7d",
-      "artist": "Hunxho",
-      "date": "Mon Dec 14",
-      "localDate": "2026-12-14",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1A7JF8_",
       "artist": "Bernadette Peters",
@@ -777,6 +749,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAkeFf",
+      "artist": "Scientist",
+      "date": "Wed Dec 30",
+      "localDate": "2026-12-30",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_Kj0LtB6",
       "artist": "ILLENIUM",
       "date": "Wed Dec 30",
@@ -903,6 +882,13 @@
       "reason": "cancelled"
     },
     {
+      "id": "Z7r9jZ1AAk7kp",
+      "artist": "The Lemon Twigs",
+      "date": "Thu Dec 31",
+      "localDate": "2026-12-31",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Af8dAf",
       "artist": "Thievery Corporation",
       "date": "Thu Dec 31",
@@ -1010,6 +996,13 @@
     {
       "id": "Z7r9jZ1AAAZ_N",
       "artist": "Four Tet",
+      "date": "Sat Jan 2",
+      "localDate": "2027-01-02",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7k9",
+      "artist": "The Dirty Dozen Brass Band",
       "date": "Sat Jan 2",
       "localDate": "2027-01-02",
       "reason": "no taste match"
@@ -2212,6 +2205,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAk7FZ",
+      "artist": "Marty O'Reilly",
+      "date": "Sat Feb 6",
+      "localDate": "2027-02-06",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1AfGY_7",
       "artist": "Romare",
       "date": "Sat Feb 6",
@@ -2293,6 +2293,13 @@
       "artist": "Karaoke Tuesday",
       "date": "Tue Feb 9",
       "localDate": "2027-02-09",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7Fv",
+      "artist": "The Milk Carton Kids",
+      "date": "Wed Feb 10",
+      "localDate": "2027-02-10",
       "reason": "no taste match"
     },
     {
@@ -2646,6 +2653,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAk74y",
+      "artist": "The Sun Ra Arkestra",
+      "date": "Fri Feb 19",
+      "localDate": "2027-02-19",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Af1dO0",
       "artist": "Fink",
       "date": "Fri Feb 19",
@@ -2697,6 +2711,13 @@
     {
       "id": "G5vYZ_9N0u-4p",
       "artist": "Grupo Pesado",
+      "date": "Sat Feb 20",
+      "localDate": "2027-02-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7pZ",
+      "artist": "The Sun Ra Arkestra",
       "date": "Sat Feb 20",
       "localDate": "2027-02-20",
       "reason": "no taste match"
@@ -2795,6 +2816,13 @@
     {
       "id": "rZ7HnEZ1AfC7o7",
       "artist": "Alt Bloom",
+      "date": "Tue Feb 23",
+      "localDate": "2027-02-23",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7bd",
+      "artist": "Sylvie",
       "date": "Tue Feb 23",
       "localDate": "2027-02-23",
       "reason": "no taste match"
@@ -2961,8 +2989,22 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bJiclfL",
+      "artist": "Beats Antique",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_bGBOeFq",
       "artist": "Whitey Morgan & the 78s",
+      "date": "Fri Feb 26",
+      "localDate": "2027-02-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7Qk",
+      "artist": "Brainstory",
       "date": "Fri Feb 26",
       "localDate": "2027-02-26",
       "reason": "no taste match"
@@ -3068,6 +3110,13 @@
     {
       "id": "G5vYZ_fwtA1Kr",
       "artist": "The Fab Four",
+      "date": "Sat Feb 27",
+      "localDate": "2027-02-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAxFM",
+      "artist": "Horse Vision",
       "date": "Sat Feb 27",
       "localDate": "2027-02-27",
       "reason": "no taste match"
@@ -3598,6 +3647,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAk7j-",
+      "artist": "Gwenifer Raymond",
+      "date": "Fri Mar 12",
+      "localDate": "2027-03-12",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Afovrf",
       "artist": "Rio Romeo",
       "date": "Fri Mar 12",
@@ -3659,7 +3715,42 @@
       "date": "Sat Mar 13",
       "localDate": "2027-03-13",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfCdFf",
+      "artist": "Ruby Waters",
+      "date": "Sat Mar 13",
+      "localDate": "2027-03-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfF0oV",
+      "artist": "Sunday Brunch! Mimosas, Motown, & Top Shelf Classics March 14Brunch Anzu at 11:30 AM / Show at 12:45 PM",
+      "date": "Sun Mar 14",
+      "localDate": "2027-03-14",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7Pobv",
+      "artist": "John Zorn",
+      "date": "Sun Mar 14",
+      "localDate": "2027-03-14",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4e4qS",
+      "artist": "Parlor Greens",
+      "date": "Sun Mar 14",
+      "localDate": "2027-03-14",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9xuakYQ",
+      "artist": "BERTHA: Grateful Drag",
+      "date": "Sun Mar 14",
+      "localDate": "2027-03-14",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 495
+  "eventCount": 508
 }
