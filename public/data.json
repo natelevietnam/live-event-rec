@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-16T06:19:44.348Z",
+  "generatedAt": "2026-12-16T21:30:18.551Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-16T06:19:44Z",
-      "endDateTime": "2027-03-16T06:19:44Z"
+      "startDateTime": "2026-12-16T21:30:18Z",
+      "endDateTime": "2027-03-16T21:30:18Z"
     },
-    "eventsConsidered": 505,
-    "eventsReported": 505,
+    "eventsConsidered": 517,
+    "eventsReported": 517,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 124
+      "count": 128
     },
     {
       "name": "Other",
@@ -54,11 +54,11 @@
     },
     {
       "name": "Alternative",
-      "count": 56
+      "count": 57
     },
     {
       "name": "Dance/Electronic",
-      "count": 37
+      "count": 42
     },
     {
       "name": "Pop",
@@ -70,11 +70,11 @@
     },
     {
       "name": "R&B",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Blues",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Country",
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 5 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 4 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 5,
+          "daysUntilShow": 4,
           "imminent": true
         },
         "effort": {
@@ -455,6 +455,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAvIpa",
+      "artist": "Takuya Nakamura",
+      "date": "Sat Dec 19",
+      "localDate": "2026-12-19",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1AfGb-7",
       "artist": "Franc D'ambrosio",
       "date": "Sat Dec 19",
@@ -490,6 +497,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AA77jd",
+      "artist": "RAMONES X",
+      "date": "Sat Dec 19",
+      "localDate": "2026-12-19",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Af8o7V",
       "artist": "The Emo Night Tour",
       "date": "Sat Dec 19",
@@ -506,6 +520,13 @@
     {
       "id": "Z7r9jZ1AAAw7_",
       "artist": "Emo Nite",
+      "date": "Sat Dec 19",
+      "localDate": "2026-12-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAef17",
+      "artist": "Hedex",
       "date": "Sat Dec 19",
       "localDate": "2026-12-19",
       "reason": "no taste match"
@@ -562,6 +583,13 @@
     {
       "id": "G5vYZ_okloqsV",
       "artist": "A John Prine Christmas with The Jenner Fox Band",
+      "date": "Sun Dec 20",
+      "localDate": "2026-12-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA77j7",
+      "artist": "RAMONES X",
       "date": "Sun Dec 20",
       "localDate": "2026-12-20",
       "reason": "no taste match"
@@ -931,6 +959,20 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAeb7P",
+      "artist": "Beltran",
+      "date": "Fri Jan 1",
+      "localDate": "2027-01-01",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA70__",
+      "artist": "AYYBO",
+      "date": "Fri Jan 1",
+      "localDate": "2027-01-01",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAeZC_",
       "artist": "Fresh Start",
       "date": "Sat Jan 2",
@@ -1059,6 +1101,13 @@
     {
       "id": "rZ7HnEZ1Afa7x7",
       "artist": "Com Truise",
+      "date": "Fri Jan 8",
+      "localDate": "2027-01-08",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAkAqE",
+      "artist": "House of Heavy",
       "date": "Fri Jan 8",
       "localDate": "2027-01-08",
       "reason": "no taste match"
@@ -1827,6 +1876,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1A7PEqd",
+      "artist": "Revisiting Creedence",
+      "date": "Fri Jan 29",
+      "localDate": "2027-01-29",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_bN-3XxX",
       "artist": "Punchis Banda Rave",
       "date": "Fri Jan 29",
@@ -2111,6 +2167,13 @@
       "artist": "Twin Fin",
       "date": "Fri Feb 5",
       "localDate": "2027-02-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bwwT_S3",
+      "artist": "Keyshia Cole",
+      "date": "Sat Feb 6",
+      "localDate": "2027-02-06",
       "reason": "no taste match"
     },
     {
@@ -2443,6 +2506,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AA79az",
+      "artist": "Eddie 9V",
+      "date": "Sat Feb 13",
+      "localDate": "2027-02-13",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_pQX7WJV",
       "artist": "Natalia Jimenez",
       "date": "Sun Feb 14",
@@ -2482,6 +2552,13 @@
       "artist": "Pancho Barraza",
       "date": "Sun Feb 14",
       "localDate": "2027-02-14",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfPwOK",
+      "artist": "Sawyer Hill",
+      "date": "Tue Feb 16",
+      "localDate": "2027-02-16",
       "reason": "no taste match"
     },
     {
@@ -3549,6 +3626,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ_bWTIJek",
+      "artist": "Macy Gray",
+      "date": "Wed Mar 10",
+      "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Afo6r7",
       "artist": "SML",
       "date": "Thu Mar 11",
@@ -3731,5 +3815,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 505
+  "eventCount": 517
 }
