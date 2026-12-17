@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-16T21:30:18.551Z",
+  "generatedAt": "2026-12-17T06:52:22.884Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-16T21:30:18Z",
-      "endDateTime": "2027-03-16T21:30:18Z"
+      "startDateTime": "2026-12-17T06:52:22Z",
+      "endDateTime": "2027-03-17T06:52:22Z"
     },
-    "eventsConsidered": 517,
-    "eventsReported": 517,
+    "eventsConsidered": 515,
+    "eventsReported": 515,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 128
+      "count": 129
     },
     {
       "name": "Other",
-      "count": 104
+      "count": 101
     },
     {
       "name": "Alternative",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Dance/Electronic",
@@ -66,18 +66,18 @@
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 25
+      "count": 23
     },
     {
       "name": "R&B",
       "count": 22
     },
     {
-      "name": "Blues",
+      "name": "Country",
       "count": 15
     },
     {
-      "name": "Country",
+      "name": "Blues",
       "count": 14
     },
     {
@@ -94,7 +94,7 @@
     },
     {
       "name": "Folk",
-      "count": 9
+      "count": 10
     },
     {
       "name": "World",
@@ -202,69 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "G5vYZ_p1OY9B-",
-      "artist": "Heroes & Harmony",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfZwQ7",
-      "artist": "Open Mic Night",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A7PEAv",
-      "artist": "Kat Edmonson",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGyof",
-      "artist": "Labiahead - California Tour 2026 - 2 Nights!",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4v3jK",
-      "artist": "rexv2 — Baby Houston Tour",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "cancelled"
-    },
-    {
-      "id": "G5vYZ_o9gbWzH",
-      "artist": "Yung Gravy",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af0d8S",
-      "artist": "Pokey LaFarge",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1A70_oM",
-      "artist": "Pokey LaFarge",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7vof",
-      "artist": "Kim Petras",
-      "date": "Wed Dec 16",
-      "localDate": "2026-12-16",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1Afu4r7",
       "artist": "82MAJOR",
@@ -3262,15 +3199,15 @@
       "reason": "no taste match"
     },
     {
-      "id": "rZ7HnEZ1AfFEQ7",
-      "artist": "Karaoke Tuesday",
+      "id": "rZ7HnEZ1A4e_Jd",
+      "artist": "Under The Rug",
       "date": "Tue Mar 2",
       "localDate": "2027-03-02",
       "reason": "no taste match"
     },
     {
-      "id": "rZ7HnEZ1A4e_Jd",
-      "artist": "Under The Rug",
+      "id": "rZ7HnEZ1AfFEQ7",
+      "artist": "Karaoke Tuesday",
       "date": "Tue Mar 2",
       "localDate": "2027-03-02",
       "reason": "no taste match"
@@ -3813,7 +3750,56 @@
       "date": "Mon Mar 15",
       "localDate": "2027-03-15",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9AN8wqP",
+      "artist": "Chiodos",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAfoU",
+      "artist": "Chiodos",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7I0F",
+      "artist": "Sophia Stel",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vKrK",
+      "artist": "sophia stel",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7Mq3",
+      "artist": "Noah Gundersen",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_ph3QTia",
+      "artist": "Noah Rinker",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfFEuV",
+      "artist": "Karaoke Tuesday",
+      "date": "Tue Mar 16",
+      "localDate": "2027-03-16",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 517
+  "eventCount": 515
 }
