@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-17T06:52:22.884Z",
+  "generatedAt": "2026-12-17T18:12:35.207Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,11 +36,11 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-17T06:52:22Z",
-      "endDateTime": "2027-03-17T06:52:22Z"
+      "startDateTime": "2026-12-17T18:12:35Z",
+      "endDateTime": "2027-03-17T18:12:35Z"
     },
-    "eventsConsidered": 515,
-    "eventsReported": 515,
+    "eventsConsidered": 521,
+    "eventsReported": 521,
     "truncated": false
   },
   "genres": [
@@ -50,7 +50,7 @@
     },
     {
       "name": "Other",
-      "count": 101
+      "count": 105
     },
     {
       "name": "Alternative",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Hip-Hop/Rap",
@@ -111,6 +111,10 @@
     {
       "name": "Reggae",
       "count": 2
+    },
+    {
+      "name": "Comedy",
+      "count": 1
     },
     {
       "name": "Music",
@@ -163,7 +167,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 4 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 3 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +190,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 4,
+          "daysUntilShow": 3,
           "imminent": true
         },
         "effort": {
@@ -429,6 +433,13 @@
     {
       "id": "G5vYZ_8KPzcMP",
       "artist": "Wang Leehom",
+      "date": "Sat Dec 19",
+      "localDate": "2026-12-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAAfp",
+      "artist": "Sami Beigi",
       "date": "Sat Dec 19",
       "localDate": "2026-12-19",
       "reason": "no taste match"
@@ -1267,6 +1278,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A47NCd",
+      "artist": "Karlous Miller",
+      "date": "Sat Jan 16",
+      "localDate": "2027-01-16",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Afuf37",
       "artist": "Red NOT Chili Peppers",
       "date": "Sat Jan 16",
@@ -1332,6 +1350,13 @@
     {
       "id": "rZ7HnEZ1AfF-fV",
       "artist": "La Reezy —Skiddle Bandana Tour",
+      "date": "Sat Jan 16",
+      "localDate": "2027-01-16",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47N8N",
+      "artist": "Karlous Miller",
       "date": "Sat Jan 16",
       "localDate": "2027-01-16",
       "reason": "no taste match"
@@ -1465,6 +1490,13 @@
     {
       "id": "Z7r9jZ1AA7O7A",
       "artist": "Alan Cumming",
+      "date": "Fri Jan 22",
+      "localDate": "2027-01-22",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bTlEKlo",
+      "artist": "Conan O'Brien",
       "date": "Fri Jan 22",
       "localDate": "2027-01-22",
       "reason": "no taste match"
@@ -1878,6 +1910,13 @@
     {
       "id": "Z7r9jZ1AAA3ab",
       "artist": "North Mississippi Allstars",
+      "date": "Sat Jan 30",
+      "localDate": "2027-01-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA686",
+      "artist": "Jubin Nautiyal",
       "date": "Sat Jan 30",
       "localDate": "2027-01-30",
       "reason": "no taste match"
@@ -3143,6 +3182,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAAU7p",
+      "artist": "Jess Lee",
+      "date": "Sun Feb 28",
+      "localDate": "2027-02-28",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAvzfV",
       "artist": "Valley",
       "date": "Mon Mar 1",
@@ -3801,5 +3847,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 515
+  "eventCount": 521
 }
