@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-17T18:12:35.207Z",
+  "generatedAt": "2026-12-18T06:14:11.875Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,21 +36,21 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-17T18:12:35Z",
-      "endDateTime": "2027-03-17T18:12:35Z"
+      "startDateTime": "2026-12-18T06:14:11Z",
+      "endDateTime": "2027-03-18T06:14:11Z"
     },
-    "eventsConsidered": 521,
-    "eventsReported": 521,
+    "eventsConsidered": 519,
+    "eventsReported": 519,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 129
+      "count": 128
     },
     {
       "name": "Other",
-      "count": 105
+      "count": 106
     },
     {
       "name": "Alternative",
@@ -58,15 +58,15 @@
     },
     {
       "name": "Dance/Electronic",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Pop",
-      "count": 31
+      "count": 29
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 23
+      "count": 22
     },
     {
       "name": "R&B",
@@ -97,12 +97,12 @@
       "count": 10
     },
     {
-      "name": "World",
+      "name": "Metal",
       "count": 9
     },
     {
-      "name": "Metal",
-      "count": 8
+      "name": "World",
+      "count": 9
     },
     {
       "name": "Classical",
@@ -206,41 +206,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1Afu4r7",
-      "artist": "82MAJOR",
-      "date": "Thu Dec 17",
-      "localDate": "2026-12-17",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA79aJ",
-      "artist": "Miles Minnick",
-      "date": "Thu Dec 17",
-      "localDate": "2026-12-17",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfuIO7",
-      "artist": "The Polish Ambassador",
-      "date": "Thu Dec 17",
-      "localDate": "2026-12-17",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfuErf",
-      "artist": "Ignite",
-      "date": "Thu Dec 17",
-      "localDate": "2026-12-17",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_320sgVQ",
-      "artist": "Victoria Monét",
-      "date": "Thu Dec 17",
-      "localDate": "2026-12-17",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1A4v4_S",
       "artist": "Big Bad Bitchfest 3 (Night 1)",
@@ -1712,13 +1677,6 @@
       "reason": "no taste match"
     },
     {
-      "id": "rZ7HnEZ1AfuU_V",
-      "artist": "The Flatliners",
-      "date": "Tue Jan 26",
-      "localDate": "2027-01-26",
-      "reason": "no taste match"
-    },
-    {
       "id": "G5vYZ_30jAtQd",
       "artist": "Bad Suns",
       "date": "Tue Jan 26",
@@ -2286,6 +2244,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A47Jbd",
+      "artist": "The Queers",
+      "date": "Wed Feb 10",
+      "localDate": "2027-02-10",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAk7Fv",
       "artist": "The Milk Carton Kids",
       "date": "Wed Feb 10",
@@ -2693,7 +2658,7 @@
     },
     {
       "id": "G5vYZ_bMNkqw4",
-      "artist": "Brotherhood  - A Doobie Brothers Tribute Band",
+      "artist": "Doobies Inc. - a Tribute To the Doobie Brothers",
       "date": "Sat Feb 20",
       "localDate": "2027-02-20",
       "reason": "no taste match"
@@ -3007,15 +2972,15 @@
       "reason": "no taste match"
     },
     {
-      "id": "Z7r9jZ1AAk7Qk",
-      "artist": "Brainstory",
+      "id": "rZ7HnEZ1Afudaf",
+      "artist": "Jack Kays and his Band",
       "date": "Fri Feb 26",
       "localDate": "2027-02-26",
       "reason": "no taste match"
     },
     {
-      "id": "rZ7HnEZ1Afudaf",
-      "artist": "Jack Kays and his Band",
+      "id": "Z7r9jZ1AAk7Qk",
+      "artist": "Brainstory",
       "date": "Fri Feb 26",
       "localDate": "2027-02-26",
       "reason": "no taste match"
@@ -3845,7 +3810,28 @@
       "date": "Tue Mar 16",
       "localDate": "2027-03-16",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afe9uf",
+      "artist": "Dogma",
+      "date": "Wed Mar 17",
+      "localDate": "2027-03-17",
+      "reason": "cancelled"
+    },
+    {
+      "id": "Z7r9jZ1AAAoFE",
+      "artist": "Noga Erez",
+      "date": "Wed Mar 17",
+      "localDate": "2027-03-17",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_p1g51As",
+      "artist": "Akira Yamaoka",
+      "date": "Wed Mar 17",
+      "localDate": "2027-03-17",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 521
+  "eventCount": 519
 }
