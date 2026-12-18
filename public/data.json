@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-18T06:14:11.875Z",
+  "generatedAt": "2026-12-18T17:58:43.130Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,21 +36,21 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-18T06:14:11Z",
-      "endDateTime": "2027-03-18T06:14:11Z"
+      "startDateTime": "2026-12-18T17:58:43Z",
+      "endDateTime": "2027-03-18T17:58:43Z"
     },
-    "eventsConsidered": 519,
-    "eventsReported": 519,
+    "eventsConsidered": 522,
+    "eventsReported": 522,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 128
+      "count": 129
     },
     {
       "name": "Other",
-      "count": 106
+      "count": 107
     },
     {
       "name": "Alternative",
@@ -85,16 +85,16 @@
       "count": 13
     },
     {
+      "name": "Folk",
+      "count": 11
+    },
+    {
       "name": "Latin",
       "count": 11
     },
     {
       "name": "Miscellaneous",
       "count": 11
-    },
-    {
-      "name": "Folk",
-      "count": 10
     },
     {
       "name": "Metal",
@@ -167,7 +167,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 3 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. 2 days out. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -190,7 +190,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 3,
+          "daysUntilShow": 2,
           "imminent": true
         },
         "effort": {
@@ -1089,6 +1089,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAe9j4",
+      "artist": "Nora Brown",
+      "date": "Sun Jan 10",
+      "localDate": "2027-01-10",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_fSjRxKM",
       "artist": "LeAnn Rimes",
       "date": "Sun Jan 10",
@@ -1574,6 +1581,13 @@
     {
       "id": "16vjZ_puUG7zSRI",
       "artist": "Christian Nodal",
+      "date": "Sat Jan 23",
+      "localDate": "2027-01-23",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7J3p4",
+      "artist": "Pete Floyd",
       "date": "Sat Jan 23",
       "localDate": "2027-01-23",
       "reason": "no taste match"
@@ -3497,6 +3511,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A47x0S",
+      "artist": "quickly, quickly",
+      "date": "Mon Mar 8",
+      "localDate": "2027-03-08",
+      "reason": "no taste match"
+    },
+    {
       "id": "G5vYZ_3T0dUAS",
       "artist": "strongboi",
       "date": "Tue Mar 9",
@@ -3833,5 +3854,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 519
+  "eventCount": 522
 }
