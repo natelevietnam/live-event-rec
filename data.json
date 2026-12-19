@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-19T05:55:15.988Z",
+  "generatedAt": "2026-12-19T17:27:26.840Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,11 +36,11 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-19T05:55:15Z",
-      "endDateTime": "2027-03-19T05:55:15Z"
+      "startDateTime": "2026-12-19T17:27:26Z",
+      "endDateTime": "2027-03-19T17:27:26Z"
     },
-    "eventsConsidered": 526,
-    "eventsReported": 526,
+    "eventsConsidered": 525,
+    "eventsReported": 525,
     "truncated": false
   },
   "genres": [
@@ -58,7 +58,7 @@
     },
     {
       "name": "Dance/Electronic",
-      "count": 43
+      "count": 42
     },
     {
       "name": "Pop",
@@ -167,7 +167,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. 2 days out. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. Tomorrow. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -190,7 +190,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 2,
+          "daysUntilShow": 1,
           "imminent": true
         },
         "effort": {
@@ -206,13 +206,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAAAC9",
-      "artist": "Genesi",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAZkP_",
       "artist": "Elf in Concert",
@@ -3882,5 +3875,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 526
+  "eventCount": 525
 }
