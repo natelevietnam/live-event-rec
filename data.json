@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-18T17:58:43.130Z",
+  "generatedAt": "2026-12-19T05:55:15.988Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,29 +36,29 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-18T17:58:43Z",
-      "endDateTime": "2027-03-18T17:58:43Z"
+      "startDateTime": "2026-12-19T05:55:15Z",
+      "endDateTime": "2027-03-19T05:55:15Z"
     },
-    "eventsConsidered": 522,
-    "eventsReported": 522,
+    "eventsConsidered": 526,
+    "eventsReported": 526,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 129
+      "count": 128
     },
     {
       "name": "Other",
-      "count": 107
+      "count": 105
     },
     {
       "name": "Alternative",
-      "count": 58
+      "count": 56
     },
     {
       "name": "Dance/Electronic",
-      "count": 41
+      "count": 43
     },
     {
       "name": "Pop",
@@ -66,15 +66,15 @@
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 22
+      "count": 23
     },
     {
       "name": "R&B",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Country",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Blues",
@@ -97,20 +97,20 @@
       "count": 11
     },
     {
+      "name": "World",
+      "count": 10
+    },
+    {
       "name": "Metal",
       "count": 9
     },
     {
-      "name": "World",
-      "count": 9
-    },
-    {
       "name": "Classical",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Reggae",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Comedy",
@@ -206,104 +206,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "rZ7HnEZ1A4v4_S",
-      "artist": "Big Bad Bitchfest 3 (Night 1)",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAZkP9",
-      "artist": "Elf in Concert",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7486",
-      "artist": "Robert Glasper",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8oC-HnX",
-      "artist": "Venna",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4v0AK",
-      "artist": "CONCISION/ Almost November/ State of Reliance/ Swanblood/ Paper Cranes",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_owBzL2J",
-      "artist": "Death Angel",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe4Qk",
-      "artist": "The Mother Hips",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGbOV",
-      "artist": "Franc D'ambrosio",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_bKGpSFb",
-      "artist": "Faith No More",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_3TKcd9P",
-      "artist": "Elvin Bishop",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGN-f",
-      "artist": "Petey USA",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfCZo7",
-      "artist": "Nueve Lio",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvbkA",
-      "artist": "Milk & Bone",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A47Ajd",
-      "artist": "House of Funk",
-      "date": "Fri Dec 18",
-      "localDate": "2026-12-18",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAAAC9",
       "artist": "Genesi",
@@ -699,6 +601,13 @@
     {
       "id": "rZ7HnEZ1AfGKZ0",
       "artist": "Paula West New Year's Eve Concert 7pm",
+      "date": "Thu Dec 31",
+      "localDate": "2026-12-31",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47YrK",
+      "artist": "Andre Nickatina",
       "date": "Thu Dec 31",
       "localDate": "2026-12-31",
       "reason": "no taste match"
@@ -1618,7 +1527,7 @@
       "artist": "House Party Rave",
       "date": "Sat Jan 23",
       "localDate": "2027-01-23",
-      "reason": "no taste match"
+      "reason": "cancelled"
     },
     {
       "id": "Z7r9jZ1AAZo-f",
@@ -1637,6 +1546,13 @@
     {
       "id": "G5vYZ_f13Dqog",
       "artist": "TesseracT",
+      "date": "Sun Jan 24",
+      "localDate": "2027-01-24",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAkd0Z",
+      "artist": "THE LEGEND OF KORRA IN CONCERT",
       "date": "Sun Jan 24",
       "localDate": "2027-01-24",
       "reason": "no taste match"
@@ -1786,6 +1702,13 @@
       "artist": "The California Honeydrops",
       "date": "Thu Jan 28",
       "localDate": "2027-01-28",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAYa7",
+      "artist": "The Piano Guys",
+      "date": "Fri Jan 29",
+      "localDate": "2027-01-29",
       "reason": "no taste match"
     },
     {
@@ -2097,6 +2020,20 @@
       "reason": "no taste match"
     },
     {
+      "id": "16tZkpo37ZAGe6e2",
+      "artist": "Eddy Baker & Dead Hippie: the Darkside Tour",
+      "date": "Fri Feb 5",
+      "localDate": "2027-02-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47E7N",
+      "artist": "Eddy Baker & Dead Hippie: The Darkside Tour",
+      "date": "Fri Feb 5",
+      "localDate": "2027-02-05",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAvgPd",
       "artist": "Twinsick",
       "date": "Fri Feb 5",
@@ -2106,6 +2043,13 @@
     {
       "id": "rZ7HnEZ1Af8fe7",
       "artist": "rum.gold",
+      "date": "Fri Feb 5",
+      "localDate": "2027-02-05",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_ZN",
+      "artist": "Sol Horizon",
       "date": "Fri Feb 5",
       "localDate": "2027-02-05",
       "reason": "no taste match"
@@ -2139,6 +2083,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAAOf3",
+      "artist": "WayV",
+      "date": "Sat Feb 6",
+      "localDate": "2027-02-06",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Afu0P0",
       "artist": "The Sways",
       "date": "Sat Feb 6",
@@ -2148,6 +2099,13 @@
     {
       "id": "Z7r9jZ1AAefu4",
       "artist": "Thee Phantom & Illharmonic Orchestra",
+      "date": "Sat Feb 6",
+      "localDate": "2027-02-06",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAKvp",
+      "artist": "camoufly",
       "date": "Sat Feb 6",
       "localDate": "2027-02-06",
       "reason": "no taste match"
@@ -2433,6 +2391,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AA7P0e",
+      "artist": "Interplanetary Criminal",
+      "date": "Sat Feb 13",
+      "localDate": "2027-02-13",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAAxOV",
       "artist": "The Rocky Horror Picture Show",
       "date": "Sat Feb 13",
@@ -2645,6 +2610,13 @@
     {
       "id": "rZ7HnEZ1Af1dO0",
       "artist": "Fink",
+      "date": "Fri Feb 19",
+      "localDate": "2027-02-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAvev8",
+      "artist": "Small Brown Bike",
       "date": "Fri Feb 19",
       "localDate": "2027-02-19",
       "reason": "no taste match"
@@ -3336,6 +3308,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAAxq0",
+      "artist": "Fey",
+      "date": "Fri Mar 5",
+      "localDate": "2027-03-05",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAA_vF",
       "artist": "Umphrey's McGee",
       "date": "Fri Mar 5",
@@ -3525,6 +3504,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A479PS",
+      "artist": "Jason Joshua",
+      "date": "Tue Mar 9",
+      "localDate": "2027-03-09",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1A4vfud",
       "artist": "Temper City",
       "date": "Tue Mar 9",
@@ -3599,6 +3585,13 @@
       "artist": "Macy Gray",
       "date": "Wed Mar 10",
       "localDate": "2027-03-10",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7j9",
+      "artist": "76th Street",
+      "date": "Thu Mar 11",
+      "localDate": "2027-03-11",
       "reason": "no taste match"
     },
     {
@@ -3833,6 +3826,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "Z7r9jZ1AAZaPF",
+      "artist": "Nervosa",
+      "date": "Wed Mar 17",
+      "localDate": "2027-03-17",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Afe9uf",
       "artist": "Dogma",
       "date": "Wed Mar 17",
@@ -3852,7 +3852,35 @@
       "date": "Wed Mar 17",
       "localDate": "2027-03-17",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAe4Qf",
+      "artist": "Nile",
+      "date": "Thu Mar 18",
+      "localDate": "2027-03-18",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA748o",
+      "artist": "Helena Deland",
+      "date": "Thu Mar 18",
+      "localDate": "2027-03-18",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bRouA19",
+      "artist": "Combat",
+      "date": "Thu Mar 18",
+      "localDate": "2027-03-18",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_GuCwsvv",
+      "artist": "Wheeler Walker Jr.",
+      "date": "Thu Mar 18",
+      "localDate": "2027-03-18",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 522
+  "eventCount": 526
 }
