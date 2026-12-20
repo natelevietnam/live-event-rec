@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-20T05:54:29.109Z",
+  "generatedAt": "2026-12-20T17:36:39.501Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,8 +36,8 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-20T05:54:29Z",
-      "endDateTime": "2027-03-20T05:54:29Z"
+      "startDateTime": "2026-12-20T17:36:39Z",
+      "endDateTime": "2027-03-20T17:36:39Z"
     },
     "eventsConsidered": 515,
     "eventsReported": 515,
@@ -163,7 +163,7 @@
       "score": 61,
       "raw": 52,
       "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. Tomorrow. Oakland venue, Sunday.",
+      "reason": "Adjacent to Snoop Dogg. Tonight. Oakland venue, Sunday.",
       "urgent": true,
       "breakdown": {
         "taste": {
@@ -186,7 +186,7 @@
           "at": "2026-11-24T18:00:00.000Z",
           "presaleName": null,
           "daysUntilOnsale": 0,
-          "daysUntilShow": 1,
+          "daysUntilShow": 0,
           "imminent": true
         },
         "effort": {
