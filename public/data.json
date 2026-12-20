@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-19T17:27:26.840Z",
+  "generatedAt": "2026-12-20T05:54:29.109Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,41 +36,41 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-19T17:27:26Z",
-      "endDateTime": "2027-03-19T17:27:26Z"
+      "startDateTime": "2026-12-20T05:54:29Z",
+      "endDateTime": "2027-03-20T05:54:29Z"
     },
-    "eventsConsidered": 525,
-    "eventsReported": 525,
+    "eventsConsidered": 515,
+    "eventsReported": 515,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 128
+      "count": 127
     },
     {
       "name": "Other",
-      "count": 105
+      "count": 103
     },
     {
       "name": "Alternative",
-      "count": 56
+      "count": 54
     },
     {
       "name": "Dance/Electronic",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Pop",
-      "count": 29
-    },
-    {
-      "name": "Hip-Hop/Rap",
-      "count": 23
+      "count": 28
     },
     {
       "name": "R&B",
       "count": 23
+    },
+    {
+      "name": "Hip-Hop/Rap",
+      "count": 20
     },
     {
       "name": "Country",
@@ -86,22 +86,22 @@
     },
     {
       "name": "Folk",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Latin",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Miscellaneous",
       "count": 11
     },
     {
-      "name": "World",
-      "count": 10
+      "name": "Metal",
+      "count": 9
     },
     {
-      "name": "Metal",
+      "name": "World",
       "count": 9
     },
     {
@@ -114,10 +114,6 @@
     },
     {
       "name": "Comedy",
-      "count": 1
-    },
-    {
-      "name": "Music",
       "count": 1
     },
     {
@@ -206,146 +202,6 @@
     }
   ],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAZkP_",
-      "artist": "Elf in Concert",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAeA0-",
-      "artist": "Honey Revenge",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_CB5abhn",
-      "artist": "Love Actually Live in Concert",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8n0QnDC",
-      "artist": "The Allman Betts Family Revival",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_2gkw0jq",
-      "artist": "David Archuleta",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8eFV",
-      "artist": "The Richie Cunning & DJBADDJ Holiday Special Year 2",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvI0z",
-      "artist": "The Mother Hips",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvIpa",
-      "artist": "Takuya Nakamura",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGb-7",
-      "artist": "Franc D'ambrosio",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfasF0",
-      "artist": "Shaun Cassidy - UNWRAPPED: Songs & Stories For The Holidays",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_u2LCDvy",
-      "artist": "YG",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAbPI",
-      "artist": "Missing Persons",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8KPzcMP",
-      "artist": "Wang Leehom",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAAfp",
-      "artist": "Sami Beigi",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA77jd",
-      "artist": "RAMONES X",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8o7V",
-      "artist": "The Emo Night Tour",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfCZof",
-      "artist": "Nueve Lio",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAw7_",
-      "artist": "Emo Nite",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAef17",
-      "artist": "Hedex",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afofo0",
-      "artist": "Divorced Dad Rock Night",
-      "date": "Sat Dec 19",
-      "localDate": "2026-12-19",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAZkPb",
       "artist": "Elf in Concert",
@@ -2216,6 +2072,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A47suN",
+      "artist": "Rotterdam",
+      "date": "Wed Feb 10",
+      "localDate": "2027-02-10",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAk7Fv",
       "artist": "The Milk Carton Kids",
       "date": "Wed Feb 10",
@@ -3873,7 +3736,70 @@
       "date": "Thu Mar 18",
       "localDate": "2027-03-18",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAApPv",
+      "artist": "Sevendust",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9zb3JzB",
+      "artist": "David Kushner",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfGI8V",
+      "artist": "Bo Staloch",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9d2kHKz",
+      "artist": "NTO",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_Ay",
+      "artist": "The English Beat",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_pi39fPD",
+      "artist": "Intocable",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7OAA",
+      "artist": "TMOTV: The Music of Tom Verlaine",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A477bN",
+      "artist": "Bay Ledges",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47oaK",
+      "artist": "Bungalow Collect",
+      "date": "Fri Mar 19",
+      "localDate": "2027-03-19",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 525
+  "eventCount": 515
 }
