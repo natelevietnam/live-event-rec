@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-20T17:36:39.501Z",
+  "generatedAt": "2026-12-21T06:53:16.723Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,41 +36,41 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-20T17:36:39Z",
-      "endDateTime": "2027-03-20T17:36:39Z"
+      "startDateTime": "2026-12-21T06:53:16Z",
+      "endDateTime": "2027-03-21T06:53:16Z"
     },
-    "eventsConsidered": 515,
-    "eventsReported": 515,
+    "eventsConsidered": 516,
+    "eventsReported": 516,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 127
+      "count": 129
     },
     {
       "name": "Other",
-      "count": 103
+      "count": 101
     },
     {
       "name": "Alternative",
-      "count": 54
+      "count": 53
     },
     {
       "name": "Dance/Electronic",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Pop",
-      "count": 28
+      "count": 30
     },
     {
       "name": "R&B",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Hip-Hop/Rap",
-      "count": 20
+      "count": 18
     },
     {
       "name": "Country",
@@ -106,7 +106,7 @@
     },
     {
       "name": "Classical",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Reggae",
@@ -142,122 +142,8 @@
     "genres": [],
     "travel": "all"
   },
-  "shows": [
-    {
-      "id": "G5vYZ_9fnqUMU",
-      "artist": "E-40",
-      "seed": "Snoop Dogg",
-      "seeds": [
-        "Snoop Dogg"
-      ],
-      "tier": "adjacent",
-      "eventName": "THE RAP SHOW LIVE - CELEBRATING 30 YEARS OF WEST COAST HIP-HOP",
-      "url": "https://www.ticketmaster.com/the-rap-show-live-celebrating-30-oakland-california-12-20-2026/event/1C0065752A776DF6",
-      "genre": "Hip-Hop/Rap",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "localTime": "19:00:00",
-      "weekday": "Sunday",
-      "venue": "Fox Theater - Oakland",
-      "city": "Oakland",
-      "score": 61,
-      "raw": 52,
-      "scoredOutOf": 85,
-      "reason": "Adjacent to Snoop Dogg. Tonight. Oakland venue, Sunday.",
-      "urgent": true,
-      "breakdown": {
-        "taste": {
-          "points": 20,
-          "max": 45,
-          "tier": "adjacent",
-          "exact": true,
-          "seed": "Snoop Dogg",
-          "seeds": [
-            "Snoop Dogg"
-          ],
-          "matchedOn": "E-40"
-        },
-        "urgency": {
-          "points": 18,
-          "max": 20,
-          "driver": "proximity",
-          "state": "onSaleNow",
-          "kind": "onsale",
-          "at": "2026-11-24T18:00:00.000Z",
-          "presaleName": null,
-          "daysUntilOnsale": 0,
-          "daysUntilShow": 0,
-          "imminent": true
-        },
-        "effort": {
-          "points": 14,
-          "max": 20,
-          "area": "eastBay",
-          "areaLabel": "Oakland",
-          "weeknight": false,
-          "weekday": "Sunday",
-          "weeknightPenalty": 0
-        }
-      }
-    }
-  ],
+  "shows": [],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAZkPb",
-      "artist": "Elf in Concert",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe4Q6",
-      "artist": "The Mother Hips",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Afasv0",
-      "artist": "Set Your Goals",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA748F",
-      "artist": "Robert Glasper",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_8n0hnDQ",
-      "artist": "The Allman Betts Family Revival",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8eP0",
-      "artist": "Nueve Lio",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_okloqsV",
-      "artist": "A John Prine Christmas with The Jenner Fox Band",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA77j7",
-      "artist": "RAMONES X",
-      "date": "Sun Dec 20",
-      "localDate": "2026-12-20",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1A4vEPS",
       "artist": "Torpedo Wharf + Otoliths + Send for Help",
@@ -700,6 +586,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "G5vYZ__8N9esJ",
+      "artist": "Movie",
+      "date": "Wed Jan 6",
+      "localDate": "2027-01-06",
+      "reason": "no taste match"
+    },
+    {
       "id": "rZ7HnEZ1Af8-_7",
       "artist": "Sab Star",
       "date": "Wed Jan 6",
@@ -891,6 +784,13 @@
     {
       "id": "G5vYZ_fH4Ykft",
       "artist": "CAKE",
+      "date": "Wed Jan 13",
+      "localDate": "2027-01-13",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ__8P4eME",
+      "artist": "Movie",
       "date": "Wed Jan 13",
       "localDate": "2027-01-13",
       "reason": "no taste match"
@@ -3799,7 +3699,63 @@
       "date": "Fri Mar 19",
       "localDate": "2027-03-19",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAvfAy",
+      "artist": "San Francisco Gay Men's Chorus",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A70_-E",
+      "artist": "Audra McDonald",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_bXdUUE9",
+      "artist": "ALO",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_95eaND5",
+      "artist": "Mya",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAA_ke",
+      "artist": "The English Beat",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_fBqa1Zf",
+      "artist": "Careless Whisper",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4eZOd",
+      "artist": "Electric Feels",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8JOV",
+      "artist": "We Touch Grass: Anime Rave",
+      "date": "Sat Mar 20",
+      "localDate": "2027-03-20",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 515
+  "eventCount": 516
 }
