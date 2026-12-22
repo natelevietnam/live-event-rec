@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-21T21:26:21.391Z",
+  "generatedAt": "2026-12-22T07:18:14.354Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-21T21:26:21Z",
-      "endDateTime": "2027-03-21T21:26:21Z"
+      "startDateTime": "2026-12-22T07:18:14Z",
+      "endDateTime": "2027-03-22T07:18:14Z"
     },
-    "eventsConsidered": 517,
-    "eventsReported": 517,
+    "eventsConsidered": 521,
+    "eventsReported": 521,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 129
+      "count": 132
     },
     {
       "name": "Other",
@@ -113,11 +113,11 @@
       "count": 3
     },
     {
-      "name": "Comedy",
-      "count": 1
+      "name": "New Age",
+      "count": 2
     },
     {
-      "name": "New Age",
+      "name": "Comedy",
       "count": 1
     },
     {
@@ -3762,7 +3762,35 @@
       "date": "Sat Mar 20",
       "localDate": "2027-03-20",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZbVDFHBDS",
+      "artist": "VNV Nation",
+      "date": "Sun Mar 21",
+      "localDate": "2027-03-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4v4rK",
+      "artist": "Islandman",
+      "date": "Sun Mar 21",
+      "localDate": "2027-03-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vsuK",
+      "artist": "Winyah",
+      "date": "Sun Mar 21",
+      "localDate": "2027-03-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAI88",
+      "artist": "Winyah",
+      "date": "Sun Mar 21",
+      "localDate": "2027-03-21",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 517
+  "eventCount": 521
 }
