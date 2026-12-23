@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-22T07:18:14.354Z",
+  "generatedAt": "2026-12-23T06:53:11.961Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-22T07:18:14Z",
-      "endDateTime": "2027-03-22T07:18:14Z"
+      "startDateTime": "2026-12-23T06:53:11Z",
+      "endDateTime": "2027-03-23T06:53:11Z"
     },
-    "eventsConsidered": 521,
-    "eventsReported": 521,
+    "eventsConsidered": 520,
+    "eventsReported": 520,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 132
+      "count": 134
     },
     {
       "name": "Other",
-      "count": 102
+      "count": 100
     },
     {
       "name": "Alternative",
-      "count": 53
+      "count": 52
     },
     {
       "name": "Dance/Electronic",
@@ -144,34 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "rZ7HnEZ1A4vEPS",
-      "artist": "Torpedo Wharf + Otoliths + Send for Help",
-      "date": "Tue Dec 22",
-      "localDate": "2026-12-22",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAbPS",
-      "artist": "Molly Tuttle",
-      "date": "Tue Dec 22",
-      "localDate": "2026-12-22",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_CnBCS6b",
-      "artist": "Dave Koz Christmas",
-      "date": "Tue Dec 22",
-      "localDate": "2026-12-22",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFEZ0",
-      "artist": "Karaoke Tuesday",
-      "date": "Tue Dec 22",
-      "localDate": "2026-12-22",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1AfCZZf",
       "artist": "Ray and Paul",
@@ -1161,7 +1133,7 @@
     },
     {
       "id": "rZ7HnEZ1A4v4Od",
-      "artist": "Lightris & Ekebabyy",
+      "artist": "Lightris w/ Big Frank & Sunny Low",
       "date": "Fri Jan 22",
       "localDate": "2027-01-22",
       "reason": "no taste match"
@@ -1512,6 +1484,13 @@
     {
       "id": "rZ7HnEZ1A4vVPd",
       "artist": "Gimme Gimme Disco",
+      "date": "Fri Jan 29",
+      "localDate": "2027-01-29",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47z0K",
+      "artist": "Sleepyhead",
       "date": "Fri Jan 29",
       "localDate": "2027-01-29",
       "reason": "no taste match"
@@ -3790,7 +3769,21 @@
       "date": "Sun Mar 21",
       "localDate": "2027-03-21",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af83u7",
+      "artist": "Knats",
+      "date": "Mon Mar 22",
+      "localDate": "2027-03-22",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vEoK",
+      "artist": "Snail Mail",
+      "date": "Mon Mar 22",
+      "localDate": "2027-03-22",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 521
+  "eventCount": 520
 }
