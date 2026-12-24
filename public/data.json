@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-23T06:53:11.961Z",
+  "generatedAt": "2026-12-24T07:01:41.575Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-23T06:53:11Z",
-      "endDateTime": "2027-03-23T06:53:11Z"
+      "startDateTime": "2026-12-24T07:01:41Z",
+      "endDateTime": "2027-03-24T07:01:41Z"
     },
-    "eventsConsidered": 520,
-    "eventsReported": 520,
+    "eventsConsidered": 524,
+    "eventsReported": 524,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 134
+      "count": 136
     },
     {
       "name": "Other",
-      "count": 100
+      "count": 103
     },
     {
       "name": "Alternative",
-      "count": 52
+      "count": 51
     },
     {
       "name": "Dance/Electronic",
@@ -144,13 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "rZ7HnEZ1AfCZZf",
-      "artist": "Ray and Paul",
-      "date": "Wed Dec 23",
-      "localDate": "2026-12-23",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_oKi3hZh",
       "artist": "San Francisco Gay Men's Chorus",
@@ -3783,7 +3776,42 @@
       "date": "Mon Mar 22",
       "localDate": "2027-03-22",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAvP7a",
+      "artist": "Twilight In Concert",
+      "date": "Tue Mar 23",
+      "localDate": "2027-03-23",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAMoE",
+      "artist": "Bayaan",
+      "date": "Tue Mar 23",
+      "localDate": "2027-03-23",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4ekxK",
+      "artist": "Bayaan",
+      "date": "Tue Mar 23",
+      "localDate": "2027-03-23",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7vva",
+      "artist": "Vacations",
+      "date": "Tue Mar 23",
+      "localDate": "2027-03-23",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfFEaV",
+      "artist": "Karaoke Tuesday",
+      "date": "Tue Mar 23",
+      "localDate": "2027-03-23",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 520
+  "eventCount": 524
 }
