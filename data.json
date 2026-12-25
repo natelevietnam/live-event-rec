@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-24T07:01:41.575Z",
+  "generatedAt": "2026-12-25T07:23:49.147Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-24T07:01:41Z",
-      "endDateTime": "2027-03-24T07:01:41Z"
+      "startDateTime": "2026-12-25T07:23:49Z",
+      "endDateTime": "2027-03-25T07:23:49Z"
     },
-    "eventsConsidered": 524,
-    "eventsReported": 524,
+    "eventsConsidered": 525,
+    "eventsReported": 525,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 136
+      "count": 139
     },
     {
       "name": "Other",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 30
+      "count": 28
     },
     {
       "name": "R&B",
@@ -144,41 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "G5vYZ_oKi3hZh",
-      "artist": "San Francisco Gay Men's Chorus",
-      "date": "Thu Dec 24",
-      "localDate": "2026-12-24",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_oKiK5Zt",
-      "artist": "San Francisco Gay Men's Chorus",
-      "date": "Thu Dec 24",
-      "localDate": "2026-12-24",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe4QF",
-      "artist": "Oakland Interfaith Gospel Choir",
-      "date": "Thu Dec 24",
-      "localDate": "2026-12-24",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_oKiKDZH",
-      "artist": "San Francisco Gay Men's Chorus",
-      "date": "Thu Dec 24",
-      "localDate": "2026-12-24",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe4Qa",
-      "artist": "Oakland Interfaith Gospel Choir",
-      "date": "Thu Dec 24",
-      "localDate": "2026-12-24",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_4dBauT9",
       "artist": "Sunami",
@@ -2967,7 +2932,7 @@
     },
     {
       "id": "rZ7HnEZ1AfCk7f",
-      "artist": "Al Olender",
+      "artist": "Tommy Lefroy",
       "date": "Wed Mar 3",
       "localDate": "2027-03-03",
       "reason": "no taste match"
@@ -3811,7 +3776,49 @@
       "date": "Tue Mar 23",
       "localDate": "2027-03-23",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8d70",
+      "artist": "Actors",
+      "date": "Wed Mar 24",
+      "localDate": "2027-03-24",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfuN0V",
+      "artist": "Hans Williams",
+      "date": "Wed Mar 24",
+      "localDate": "2027-03-24",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7vv8",
+      "artist": "Hans Williams",
+      "date": "Wed Mar 24",
+      "localDate": "2027-03-24",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8gp7",
+      "artist": "The Backfires",
+      "date": "Wed Mar 24",
+      "localDate": "2027-03-24",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAk7P_",
+      "artist": "Delicate Steve",
+      "date": "Wed Mar 24",
+      "localDate": "2027-03-24",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9NvXqal",
+      "artist": "Forrest Nolan",
+      "date": "Wed Mar 24",
+      "localDate": "2027-03-24",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 524
+  "eventCount": 525
 }
