@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-25T07:23:49.147Z",
+  "generatedAt": "2026-12-26T06:58:37.524Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-25T07:23:49Z",
-      "endDateTime": "2027-03-25T07:23:49Z"
+      "startDateTime": "2026-12-26T06:58:37Z",
+      "endDateTime": "2027-03-26T06:58:37Z"
     },
-    "eventsConsidered": 525,
-    "eventsReported": 525,
+    "eventsConsidered": 529,
+    "eventsReported": 529,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 139
+      "count": 140
     },
     {
       "name": "Other",
@@ -54,7 +54,7 @@
     },
     {
       "name": "Alternative",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Dance/Electronic",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 28
+      "count": 29
     },
     {
       "name": "R&B",
@@ -81,12 +81,12 @@
       "count": 14
     },
     {
-      "name": "Jazz",
+      "name": "Folk",
       "count": 13
     },
     {
-      "name": "Folk",
-      "count": 12
+      "name": "Jazz",
+      "count": 13
     },
     {
       "name": "Latin",
@@ -3818,7 +3818,35 @@
       "date": "Wed Mar 24",
       "localDate": "2027-03-24",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afuo3f",
+      "artist": "Rowena Wise",
+      "date": "Thu Mar 25",
+      "localDate": "2027-03-25",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afak4f",
+      "artist": "Olivia Barton",
+      "date": "Thu Mar 25",
+      "localDate": "2027-03-25",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47vad",
+      "artist": "Delivery —Zone 3 Album Tour",
+      "date": "Thu Mar 25",
+      "localDate": "2027-03-25",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_o1QdhEi",
+      "artist": "Kid Francescoli",
+      "date": "Thu Mar 25",
+      "localDate": "2027-03-25",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 525
+  "eventCount": 529
 }
