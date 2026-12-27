@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-26T06:58:37.524Z",
+  "generatedAt": "2026-12-27T06:51:27.918Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-26T06:58:37Z",
-      "endDateTime": "2027-03-26T06:58:37Z"
+      "startDateTime": "2026-12-27T06:51:27Z",
+      "endDateTime": "2027-03-27T06:51:27Z"
     },
-    "eventsConsidered": 529,
-    "eventsReported": 529,
+    "eventsConsidered": 531,
+    "eventsReported": 531,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 140
+      "count": 142
     },
     {
       "name": "Other",
-      "count": 103
+      "count": 101
     },
     {
       "name": "Alternative",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Dance/Electronic",
@@ -82,7 +82,7 @@
     },
     {
       "name": "Folk",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Jazz",
@@ -90,19 +90,19 @@
     },
     {
       "name": "Latin",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Miscellaneous",
       "count": 11
     },
     {
-      "name": "Metal",
+      "name": "World",
       "count": 9
     },
     {
-      "name": "World",
-      "count": 9
+      "name": "Metal",
+      "count": 8
     },
     {
       "name": "Classical",
@@ -144,27 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "G5vYZ_4dBauT9",
-      "artist": "Sunami",
-      "date": "Sat Dec 26",
-      "localDate": "2026-12-26",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA77jA",
-      "artist": "Chuck Prophet",
-      "date": "Sat Dec 26",
-      "localDate": "2026-12-26",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvo8p",
-      "artist": "Jerry's Middle Finger",
-      "date": "Sat Dec 26",
-      "localDate": "2026-12-26",
-      "reason": "no taste match"
-    },
     {
       "id": "rZ7HnEZ1A4e8oS",
       "artist": " C Breezy Quartet, Taco Mosh, PVJR",
@@ -3846,7 +3825,42 @@
       "date": "Thu Mar 25",
       "localDate": "2027-03-25",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ__dR42iQ",
+      "artist": "Banda Maguey",
+      "date": "Fri Mar 26",
+      "localDate": "2027-03-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9xUQDQK",
+      "artist": "Yoke Lore",
+      "date": "Fri Mar 26",
+      "localDate": "2027-03-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af86x7",
+      "artist": "Wild Pink",
+      "date": "Fri Mar 26",
+      "localDate": "2027-03-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af1bGV",
+      "artist": "Caiola, Próxima Parada (Nico Solo)",
+      "date": "Fri Mar 26",
+      "localDate": "2027-03-26",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_fMfzU1Z",
+      "artist": "Sadurn",
+      "date": "Fri Mar 26",
+      "localDate": "2027-03-26",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 529
+  "eventCount": 531
 }
