@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-28T07:43:04.423Z",
+  "generatedAt": "2026-12-28T23:11:32.711Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,11 +36,11 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-28T07:43:04Z",
-      "endDateTime": "2027-03-28T07:43:04Z"
+      "startDateTime": "2026-12-28T23:11:32Z",
+      "endDateTime": "2027-03-28T23:11:32Z"
     },
-    "eventsConsidered": 537,
-    "eventsReported": 537,
+    "eventsConsidered": 538,
+    "eventsReported": 538,
     "truncated": false
   },
   "genres": [
@@ -50,7 +50,7 @@
     },
     {
       "name": "Other",
-      "count": 100
+      "count": 101
     },
     {
       "name": "Alternative",
@@ -3902,7 +3902,14 @@
       "date": "Sat Mar 27",
       "localDate": "2027-03-27",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_9kTyKqX",
+      "artist": "Alexander Babu",
+      "date": "Sun Mar 28",
+      "localDate": "2027-03-28",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 537
+  "eventCount": 538
 }
