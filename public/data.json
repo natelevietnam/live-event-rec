@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-27T06:51:27.918Z",
+  "generatedAt": "2026-12-28T07:43:04.423Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-27T06:51:27Z",
-      "endDateTime": "2027-03-27T06:51:27Z"
+      "startDateTime": "2026-12-28T07:43:04Z",
+      "endDateTime": "2027-03-28T07:43:04Z"
     },
-    "eventsConsidered": 531,
-    "eventsReported": 531,
+    "eventsConsidered": 537,
+    "eventsReported": 537,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 142
+      "count": 145
     },
     {
       "name": "Other",
-      "count": 101
+      "count": 100
     },
     {
       "name": "Alternative",
-      "count": 53
+      "count": 54
     },
     {
       "name": "Dance/Electronic",
@@ -77,19 +77,19 @@
       "count": 16
     },
     {
+      "name": "Folk",
+      "count": 16
+    },
+    {
       "name": "Blues",
       "count": 14
     },
     {
-      "name": "Folk",
+      "name": "Latin",
       "count": 14
     },
     {
       "name": "Jazz",
-      "count": 13
-    },
-    {
-      "name": "Latin",
       "count": 13
     },
     {
@@ -144,20 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "rZ7HnEZ1A4e8oS",
-      "artist": " C Breezy Quartet, Taco Mosh, PVJR",
-      "date": "Sun Dec 27",
-      "localDate": "2026-12-27",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe4Q8",
-      "artist": "Jerry's Middle Finger",
-      "date": "Sun Dec 27",
-      "localDate": "2026-12-27",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAAtFF",
       "artist": "Boney James",
@@ -3860,7 +3846,63 @@
       "date": "Fri Mar 26",
       "localDate": "2027-03-26",
       "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_f1NNSmh",
+      "artist": "Rising Appalachia",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_KxgyNUt",
+      "artist": "Dancing with the Stars",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8zOf",
+      "artist": "Truck Violence, Concrete Vehicles",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4v_jd",
+      "artist": "Surfing For Daisy",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Afuyvf",
+      "artist": "Sarah Julia",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8dAV",
+      "artist": "Susannah Joffe",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_b309H41",
+      "artist": "Mariachi Tierra Mia",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8fF0",
+      "artist": "Hudson Freeman",
+      "date": "Sat Mar 27",
+      "localDate": "2027-03-27",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 531
+  "eventCount": 537
 }
