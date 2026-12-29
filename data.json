@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-29T07:53:20.760Z",
+  "generatedAt": "2026-12-29T20:37:21.423Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,21 +36,21 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-29T07:53:20Z",
-      "endDateTime": "2027-03-29T07:53:20Z"
+      "startDateTime": "2026-12-29T20:37:21Z",
+      "endDateTime": "2027-03-29T20:37:21Z"
     },
-    "eventsConsidered": 540,
-    "eventsReported": 540,
+    "eventsConsidered": 543,
+    "eventsReported": 543,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 145
+      "count": 146
     },
     {
       "name": "Other",
-      "count": 101
+      "count": 103
     },
     {
       "name": "Alternative",
@@ -719,6 +719,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4AAOK",
+      "artist": "Qozy, KIORI, Housewarmers",
+      "date": "Thu Jan 14",
+      "localDate": "2027-01-14",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAe4Qo",
       "artist": "LSD and The Search For God",
       "date": "Thu Jan 14",
@@ -980,6 +987,13 @@
     {
       "id": "rZ7HnEZ1Af8ok7",
       "artist": "Napoleon Murphy Brock",
+      "date": "Thu Jan 21",
+      "localDate": "2027-01-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4AdxK",
+      "artist": "April Day, Cosmica, Ockham",
       "date": "Thu Jan 21",
       "localDate": "2027-01-21",
       "reason": "no taste match"
@@ -1498,6 +1512,13 @@
     {
       "id": "rZ7HnEZ1AfuFPf",
       "artist": "The Arcadian Wild",
+      "date": "Sat Jan 30",
+      "localDate": "2027-01-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4AA0d",
+      "artist": "Savage Machiine",
       "date": "Sat Jan 30",
       "localDate": "2027-01-30",
       "reason": "no taste match"
@@ -3925,5 +3946,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 540
+  "eventCount": 543
 }
