@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-28T23:11:32.711Z",
+  "generatedAt": "2026-12-29T07:53:20.760Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,11 +36,11 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-28T23:11:32Z",
-      "endDateTime": "2027-03-28T23:11:32Z"
+      "startDateTime": "2026-12-29T07:53:20Z",
+      "endDateTime": "2027-03-29T07:53:20Z"
     },
-    "eventsConsidered": 538,
-    "eventsReported": 538,
+    "eventsConsidered": 540,
+    "eventsReported": 540,
     "truncated": false
   },
   "genres": [
@@ -54,7 +54,7 @@
     },
     {
       "name": "Alternative",
-      "count": 54
+      "count": 56
     },
     {
       "name": "Dance/Electronic",
@@ -3909,7 +3909,21 @@
       "date": "Sun Mar 28",
       "localDate": "2027-03-28",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vo7d",
+      "artist": "Worldpeace DMT",
+      "date": "Sun Mar 28",
+      "localDate": "2027-03-28",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1Af8SoV",
+      "artist": "Hotel Fiction",
+      "date": "Sun Mar 28",
+      "localDate": "2027-03-28",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 538
+  "eventCount": 540
 }
