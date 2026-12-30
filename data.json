@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-29T20:37:21.423Z",
+  "generatedAt": "2026-12-30T07:37:07.199Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-29T20:37:21Z",
-      "endDateTime": "2027-03-29T20:37:21Z"
+      "startDateTime": "2026-12-30T07:37:07Z",
+      "endDateTime": "2027-03-30T07:37:07Z"
     },
-    "eventsConsidered": 543,
-    "eventsReported": 543,
+    "eventsConsidered": 546,
+    "eventsReported": 546,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 146
+      "count": 147
     },
     {
       "name": "Other",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Pop",
-      "count": 29
+      "count": 30
     },
     {
       "name": "R&B",
@@ -81,7 +81,7 @@
       "count": 16
     },
     {
-      "name": "Blues",
+      "name": "Jazz",
       "count": 14
     },
     {
@@ -89,7 +89,7 @@
       "count": 14
     },
     {
-      "name": "Jazz",
+      "name": "Blues",
       "count": 13
     },
     {
@@ -117,11 +117,11 @@
       "count": 2
     },
     {
-      "name": "Comedy",
-      "count": 1
+      "name": "Religious",
+      "count": 2
     },
     {
-      "name": "Religious",
+      "name": "Comedy",
       "count": 1
     },
     {
@@ -144,20 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAAtFF",
-      "artist": "Boney James",
-      "date": "Tue Dec 29",
-      "localDate": "2026-12-29",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfFE_0",
-      "artist": "Karaoke Tuesday",
-      "date": "Tue Dec 29",
-      "localDate": "2026-12-29",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAAtFa",
       "artist": "Boney James",
@@ -506,6 +492,13 @@
       "artist": "Live on the Stoop",
       "date": "Thu Jan 7",
       "localDate": "2027-01-07",
+      "reason": "no taste match"
+    },
+    {
+      "id": "1Ae0Z__GkVkTZxp",
+      "artist": "Jack Newsome W/ Full Circle Boys - Day 1 Tour Experience",
+      "date": "Fri Jan 8",
+      "localDate": "2027-01-08",
       "reason": "no taste match"
     },
     {
@@ -2077,6 +2070,13 @@
       "reason": "no taste match"
     },
     {
+      "id": "rZ7HnEZ1A4780K",
+      "artist": "Richard Cortez: Dedicated to You",
+      "date": "Sat Feb 13",
+      "localDate": "2027-02-13",
+      "reason": "no taste match"
+    },
+    {
       "id": "Z7r9jZ1AAAxOV",
       "artist": "The Rocky Horror Picture Show",
       "date": "Sat Feb 13",
@@ -2158,6 +2158,13 @@
       "artist": "Pancho Barraza",
       "date": "Sun Feb 14",
       "localDate": "2027-02-14",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAwpa",
+      "artist": "Abbie Gamboa",
+      "date": "Mon Feb 15",
+      "localDate": "2027-02-15",
       "reason": "no taste match"
     },
     {
@@ -3944,7 +3951,21 @@
       "date": "Sun Mar 28",
       "localDate": "2027-03-28",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vfaK",
+      "artist": "The Braymores",
+      "date": "Mon Mar 29",
+      "localDate": "2027-03-29",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAAPu9",
+      "artist": "Hyukoh",
+      "date": "Mon Mar 29",
+      "localDate": "2027-03-29",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 543
+  "eventCount": 546
 }
