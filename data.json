@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-30T07:37:07.199Z",
+  "generatedAt": "2026-12-30T21:48:04.900Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-30T07:37:07Z",
-      "endDateTime": "2027-03-30T07:37:07Z"
+      "startDateTime": "2026-12-30T21:48:04Z",
+      "endDateTime": "2027-03-30T21:48:04Z"
     },
-    "eventsConsidered": 546,
-    "eventsReported": 546,
+    "eventsConsidered": 548,
+    "eventsReported": 548,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 147
+      "count": 148
     },
     {
       "name": "Other",
@@ -73,11 +73,11 @@
       "count": 18
     },
     {
-      "name": "Country",
-      "count": 16
+      "name": "Folk",
+      "count": 17
     },
     {
-      "name": "Folk",
+      "name": "Country",
       "count": 16
     },
     {
@@ -1029,6 +1029,13 @@
     {
       "id": "G5vYZ_bTlEKlo",
       "artist": "Conan O'Brien",
+      "date": "Fri Jan 22",
+      "localDate": "2027-01-22",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4AKjN",
+      "artist": "THIS IS GOING WELL, VOL 1 EP RELEASE SHOW",
       "date": "Fri Jan 22",
       "localDate": "2027-01-22",
       "reason": "no taste match"
@@ -2408,6 +2415,13 @@
     {
       "id": "rZ7HnEZ1A4ev0d",
       "artist": "Destroyer",
+      "date": "Sun Feb 21",
+      "localDate": "2027-02-21",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47Oxd",
+      "artist": "Vortxz",
       "date": "Sun Feb 21",
       "localDate": "2027-02-21",
       "reason": "no taste match"
@@ -3967,5 +3981,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 546
+  "eventCount": 548
 }
