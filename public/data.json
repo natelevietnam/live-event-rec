@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-30T21:48:04.900Z",
+  "generatedAt": "2026-12-31T07:41:32.670Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,25 +36,25 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-30T21:48:04Z",
-      "endDateTime": "2027-03-30T21:48:04Z"
+      "startDateTime": "2026-12-31T07:41:32Z",
+      "endDateTime": "2027-03-31T07:41:32Z"
     },
-    "eventsConsidered": 548,
-    "eventsReported": 548,
+    "eventsConsidered": 549,
+    "eventsReported": 549,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 148
+      "count": 151
     },
     {
       "name": "Other",
-      "count": 103
+      "count": 102
     },
     {
       "name": "Alternative",
-      "count": 56
+      "count": 57
     },
     {
       "name": "Dance/Electronic",
@@ -81,16 +81,16 @@
       "count": 16
     },
     {
-      "name": "Jazz",
-      "count": 14
-    },
-    {
       "name": "Latin",
       "count": 14
     },
     {
-      "name": "Blues",
+      "name": "Jazz",
       "count": 13
+    },
+    {
+      "name": "Blues",
+      "count": 11
     },
     {
       "name": "Miscellaneous",
@@ -106,7 +106,7 @@
     },
     {
       "name": "Classical",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Reggae",
@@ -144,62 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "Z7r9jZ1AAAtFa",
-      "artist": "Boney James",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAkeFf",
-      "artist": "Scientist",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_Kj0LtB6",
-      "artist": "ILLENIUM",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAeboy",
-      "artist": "Justice",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_KIZgFjn",
-      "artist": "Primus",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_fB9sy89",
-      "artist": "Steely Dead",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4eePN",
-      "artist": "Thievery Corporation",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAAK04",
-      "artist": "Boney James",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_KIA6n57",
       "artist": "Primus",
@@ -1428,6 +1372,13 @@
     {
       "id": "rZ7HnEZ1A47z0K",
       "artist": "Sleepyhead",
+      "date": "Fri Jan 29",
+      "localDate": "2027-01-29",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4Af7K",
+      "artist": "STEREO CHROME PRESENTS",
       "date": "Fri Jan 29",
       "localDate": "2027-01-29",
       "reason": "no taste match"
@@ -3979,7 +3930,63 @@
       "date": "Mon Mar 29",
       "localDate": "2027-03-29",
       "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47vod",
+      "artist": "David J (from Bauhaus + Love & Rockets), Dusty Gannon (from Vision Video)",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1A7J6Pp",
+      "artist": "Joshua Bell",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AAekb6",
+      "artist": "Games We Play",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_p4a1K18",
+      "artist": "This Is Lorelei",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfG-0V",
+      "artist": "Games We Play",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vy_K",
+      "artist": "Meldrop",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfCpF7",
+      "artist": "Dogpark",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfFEA0",
+      "artist": "Karaoke Tuesday",
+      "date": "Tue Mar 30",
+      "localDate": "2027-03-30",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 548
+  "eventCount": 549
 }
