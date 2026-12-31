@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-31T07:41:32.670Z",
+  "generatedAt": "2026-12-31T20:24:28.241Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,17 +36,17 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-31T07:41:32Z",
-      "endDateTime": "2027-03-31T07:41:32Z"
+      "startDateTime": "2026-12-31T20:24:28Z",
+      "endDateTime": "2027-03-31T20:24:28Z"
     },
-    "eventsConsidered": 549,
-    "eventsReported": 549,
+    "eventsConsidered": 547,
+    "eventsReported": 547,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 151
+      "count": 150
     },
     {
       "name": "Other",
@@ -69,11 +69,11 @@
       "count": 24
     },
     {
-      "name": "Hip-Hop/Rap",
-      "count": 18
+      "name": "Folk",
+      "count": 17
     },
     {
-      "name": "Folk",
+      "name": "Hip-Hop/Rap",
       "count": 17
     },
     {
@@ -145,13 +145,6 @@
   "shows": [],
   "cut": [
     {
-      "id": "G5vYZ_KIA6n57",
-      "artist": "Primus",
-      "date": "Wed Dec 30",
-      "localDate": "2026-12-30",
-      "reason": "no taste match"
-    },
-    {
       "id": "Z7r9jZ1AAAKoP",
       "artist": "Kali Uchis",
       "date": "Thu Dec 31",
@@ -210,13 +203,6 @@
     {
       "id": "Z7r9jZ1AA7EGE",
       "artist": "Molly Tuttle",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAe7uU",
-      "artist": "Deltron 3030",
       "date": "Thu Dec 31",
       "localDate": "2026-12-31",
       "reason": "no taste match"
@@ -3988,5 +3974,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 549
+  "eventCount": 547
 }
