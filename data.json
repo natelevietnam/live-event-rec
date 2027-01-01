@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2026-12-31T20:24:28.241Z",
+  "generatedAt": "2027-01-01T07:52:00.453Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,41 +36,37 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2026-12-31T20:24:28Z",
-      "endDateTime": "2027-03-31T20:24:28Z"
+      "startDateTime": "2027-01-01T07:52:00Z",
+      "endDateTime": "2027-04-01T07:52:00Z"
     },
-    "eventsConsidered": 547,
-    "eventsReported": 547,
+    "eventsConsidered": 528,
+    "eventsReported": 528,
     "truncated": false
   },
   "genres": [
     {
       "name": "Rock",
-      "count": 150
+      "count": 146
     },
     {
       "name": "Other",
-      "count": 102
+      "count": 95
     },
     {
       "name": "Alternative",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Dance/Electronic",
-      "count": 42
+      "count": 38
     },
     {
       "name": "Pop",
-      "count": 30
+      "count": 32
     },
     {
       "name": "R&B",
       "count": 24
-    },
-    {
-      "name": "Folk",
-      "count": 17
     },
     {
       "name": "Hip-Hop/Rap",
@@ -81,27 +77,31 @@
       "count": 16
     },
     {
+      "name": "Folk",
+      "count": 16
+    },
+    {
       "name": "Latin",
       "count": 14
-    },
-    {
-      "name": "Jazz",
-      "count": 13
-    },
-    {
-      "name": "Blues",
-      "count": 11
     },
     {
       "name": "Miscellaneous",
       "count": 11
     },
     {
-      "name": "World",
+      "name": "Jazz",
+      "count": 10
+    },
+    {
+      "name": "Blues",
       "count": 9
     },
     {
       "name": "Metal",
+      "count": 8
+    },
+    {
+      "name": "World",
       "count": 8
     },
     {
@@ -145,20 +145,6 @@
   "shows": [],
   "cut": [
     {
-      "id": "Z7r9jZ1AAAKoP",
-      "artist": "Kali Uchis",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGKZ0",
-      "artist": "Paula West New Year's Eve Concert 7pm",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
       "id": "rZ7HnEZ1A47YrK",
       "artist": "Andre Nickatina",
       "date": "Thu Dec 31",
@@ -166,155 +152,8 @@
       "reason": "no taste match"
     },
     {
-      "id": "G5vYZ_KjPaQe2",
-      "artist": "ILLENIUM",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7oJZ",
-      "artist": "Above & Beyond",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAeboU",
-      "artist": "Jamie xx",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAvMaM",
-      "artist": "Boney James",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "1A9Zk4VGkeUWipY",
-      "artist": "The Country Countdown",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7EGE",
-      "artist": "Molly Tuttle",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_pgFj_vL",
-      "artist": "horsegiirL",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AKP64V",
-      "artist": "Taba Chake (POSTPONED)",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "cancelled"
-    },
-    {
-      "id": "Z7r9jZ1AAk7kp",
-      "artist": "The Lemon Twigs",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1Af8dAf",
-      "artist": "Thievery Corporation",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_4BOmDw5",
-      "artist": "The Return of Jackie and Judy",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
       "id": "LvZ18Qne5lsTUPHFklPn7",
       "artist": "R&B ONLY",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfCkGV",
-      "artist": "Tainted Love",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_KIe4td1",
-      "artist": "Primus",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAv8ob",
-      "artist": "Steel Pulse",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1A4vPPS",
-      "artist": "The Emo Night Tour",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA7e0d",
-      "artist": "Snakehips",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAA0Ot",
-      "artist": "JSTJR",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA79aY",
-      "artist": "Mustache Harbor",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "G5vYZ_9rHdu7q",
-      "artist": "Gimme Gimme Disco",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "rZ7HnEZ1AfGKZV",
-      "artist": "Paula West Ring in the New Year Concert 10:30pm",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAev7F",
-      "artist": "Boney James",
       "date": "Thu Dec 31",
       "localDate": "2026-12-31",
       "reason": "no taste match"
@@ -3972,7 +3811,35 @@
       "date": "Tue Mar 30",
       "localDate": "2027-03-30",
       "reason": "no taste match"
+    },
+    {
+      "id": "Z7r9jZ1AA7v73",
+      "artist": "Rising Appalachia",
+      "date": "Wed Mar 31",
+      "localDate": "2027-03-31",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfGfbf",
+      "artist": "Will Linley",
+      "date": "Wed Mar 31",
+      "localDate": "2027-03-31",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1AfuSA0",
+      "artist": "Camel Power Club",
+      "date": "Wed Mar 31",
+      "localDate": "2027-03-31",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47v1d",
+      "artist": "Martin Luke Brown",
+      "date": "Wed Mar 31",
+      "localDate": "2027-03-31",
+      "reason": "no taste match"
     }
   ],
-  "eventCount": 547
+  "eventCount": 528
 }
