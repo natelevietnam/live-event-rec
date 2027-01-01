@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2027-01-01T07:52:00.453Z",
+  "generatedAt": "2027-01-01T20:39:53.990Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,11 +36,11 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2027-01-01T07:52:00Z",
-      "endDateTime": "2027-04-01T07:52:00Z"
+      "startDateTime": "2027-01-01T20:39:53Z",
+      "endDateTime": "2027-04-01T20:39:53Z"
     },
-    "eventsConsidered": 528,
-    "eventsReported": 528,
+    "eventsConsidered": 526,
+    "eventsReported": 526,
     "truncated": false
   },
   "genres": [
@@ -66,11 +66,7 @@
     },
     {
       "name": "R&B",
-      "count": 24
-    },
-    {
-      "name": "Hip-Hop/Rap",
-      "count": 17
+      "count": 23
     },
     {
       "name": "Country",
@@ -78,6 +74,10 @@
     },
     {
       "name": "Folk",
+      "count": 16
+    },
+    {
+      "name": "Hip-Hop/Rap",
       "count": 16
     },
     {
@@ -144,20 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "rZ7HnEZ1A47YrK",
-      "artist": "Andre Nickatina",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
-    {
-      "id": "LvZ18Qne5lsTUPHFklPn7",
-      "artist": "R&B ONLY",
-      "date": "Thu Dec 31",
-      "localDate": "2026-12-31",
-      "reason": "no taste match"
-    },
     {
       "id": "G5vYZ_KUqZNDV",
       "artist": "ILLENIUM",
@@ -3841,5 +3827,5 @@
       "reason": "no taste match"
     }
   ],
-  "eventCount": 528
+  "eventCount": 526
 }
