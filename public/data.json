@@ -1,6 +1,6 @@
 {
   "built": true,
-  "generatedAt": "2027-01-01T20:39:53.990Z",
+  "generatedAt": "2027-01-02T07:30:11.517Z",
   "horizonDays": 90,
   "weights": {
     "taste": {
@@ -36,8 +36,8 @@
     "name": "Ticketmaster Discovery API v2",
     "locality": "geoPoint=9q8y r=50mi",
     "window": {
-      "startDateTime": "2027-01-01T20:39:53Z",
-      "endDateTime": "2027-04-01T20:39:53Z"
+      "startDateTime": "2027-01-02T07:30:11Z",
+      "endDateTime": "2027-04-02T07:30:11Z"
     },
     "eventsConsidered": 526,
     "eventsReported": 526,
@@ -46,7 +46,7 @@
   "genres": [
     {
       "name": "Rock",
-      "count": 146
+      "count": 147
     },
     {
       "name": "Other",
@@ -54,11 +54,11 @@
     },
     {
       "name": "Alternative",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Dance/Electronic",
-      "count": 38
+      "count": 35
     },
     {
       "name": "Pop",
@@ -69,11 +69,11 @@
       "count": 23
     },
     {
-      "name": "Country",
-      "count": 16
+      "name": "Folk",
+      "count": 17
     },
     {
-      "name": "Folk",
+      "name": "Country",
       "count": 16
     },
     {
@@ -144,27 +144,6 @@
   },
   "shows": [],
   "cut": [
-    {
-      "id": "G5vYZ_KUqZNDV",
-      "artist": "ILLENIUM",
-      "date": "Fri Jan 1",
-      "localDate": "2027-01-01",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AAeb7P",
-      "artist": "Beltran",
-      "date": "Fri Jan 1",
-      "localDate": "2027-01-01",
-      "reason": "no taste match"
-    },
-    {
-      "id": "Z7r9jZ1AA70__",
-      "artist": "AYYBO",
-      "date": "Fri Jan 1",
-      "localDate": "2027-01-01",
-      "reason": "no taste match"
-    },
     {
       "id": "Z7r9jZ1AAeZC_",
       "artist": "Fresh Start",
@@ -3824,6 +3803,27 @@
       "artist": "Martin Luke Brown",
       "date": "Wed Mar 31",
       "localDate": "2027-03-31",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A4vJ0d",
+      "artist": "Gotts Street Park",
+      "date": "Thu Apr 1",
+      "localDate": "2027-04-01",
+      "reason": "no taste match"
+    },
+    {
+      "id": "rZ7HnEZ1A47AbS",
+      "artist": "David J",
+      "date": "Thu Apr 1",
+      "localDate": "2027-04-01",
+      "reason": "no taste match"
+    },
+    {
+      "id": "G5vYZ_82GUJke",
+      "artist": "The Mary Wallopers",
+      "date": "Thu Apr 1",
+      "localDate": "2027-04-01",
       "reason": "no taste match"
     }
   ],
